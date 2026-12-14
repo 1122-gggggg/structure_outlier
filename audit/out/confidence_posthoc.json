@@ -1,0 +1,778 @@
+{
+  "projective/match": {
+    "confidence": {
+      "support": {
+        "auc": 0.8959256399596127,
+        "aurc": 0.023819453893480006,
+        "n": 1279,
+        "success": 1130,
+        "top_0.5": {
+          "accepted": 639,
+          "wrong": 9,
+          "risk": 0.014084507042253521
+        },
+        "top_0.8": {
+          "accepted": 1023,
+          "wrong": 38,
+          "risk": 0.03714565004887586
+        }
+      },
+      "coverage": {
+        "auc": 0.8961275761715269,
+        "aurc": 0.02588445358009504,
+        "n": 1279,
+        "success": 1130,
+        "top_0.5": {
+          "accepted": 639,
+          "wrong": 14,
+          "risk": 0.02190923317683881
+        },
+        "top_0.8": {
+          "accepted": 1023,
+          "wrong": 33,
+          "risk": 0.03225806451612903
+        }
+      },
+      "agreement": {
+        "auc": 0.9056660925342994,
+        "aurc": 0.04130545083815138,
+        "n": 1279,
+        "success": 1130,
+        "top_0.5": {
+          "accepted": 639,
+          "wrong": 11,
+          "risk": 0.017214397496087636
+        },
+        "top_0.8": {
+          "accepted": 1023,
+          "wrong": 31,
+          "risk": 0.030303030303030304
+        }
+      },
+      "coverage_x_agreement": {
+        "auc": 0.9134406366929976,
+        "aurc": 0.023155352877041548,
+        "n": 1279,
+        "success": 1130,
+        "top_0.5": {
+          "accepted": 639,
+          "wrong": 12,
+          "risk": 0.018779342723004695
+        },
+        "top_0.8": {
+          "accepted": 1023,
+          "wrong": 25,
+          "risk": 0.024437927663734114
+        }
+      }
+    },
+    "static_vs": {
+      "tcd": {
+        "macro_pp": 3.582961560857936,
+        "scenes": {
+          "kitchen": 1.34,
+          "home1": 5.66,
+          "home2": 1.89,
+          "hotel1": 0.55,
+          "hotel2": 2.56,
+          "hotel3": 7.69,
+          "study": 8.97,
+          "lab": 0.0
+        },
+        "win": 44,
+        "loss": 3
+      },
+      "support": {
+        "macro_pp": 4.273575977887448,
+        "scenes": {
+          "kitchen": 1.34,
+          "home1": 5.66,
+          "home2": 1.26,
+          "hotel1": 0.55,
+          "hotel2": 3.85,
+          "hotel3": 7.69,
+          "study": 9.4,
+          "lab": 4.44
+        },
+        "win": 46,
+        "loss": 2
+      },
+      "net": {
+        "macro_pp": 0.3678048756209876,
+        "scenes": {
+          "kitchen": 0.67,
+          "home1": 0.94,
+          "home2": 0.0,
+          "hotel1": -0.55,
+          "hotel2": 1.28,
+          "hotel3": -7.69,
+          "study": 3.85,
+          "lab": 4.44
+        },
+        "win": 19,
+        "loss": 6
+      },
+      "fs": {
+        "macro_pp": 1.1240984552746554,
+        "scenes": {
+          "kitchen": 0.89,
+          "home1": 1.89,
+          "home2": 1.26,
+          "hotel1": 0.0,
+          "hotel2": 0.0,
+          "hotel3": -7.69,
+          "study": 5.98,
+          "lab": 6.67
+        },
+        "win": 32,
+        "loss": 9
+      },
+      "full": {
+        "macro_pp": 0.27088799990846457,
+        "scenes": {
+          "kitchen": 0.22,
+          "home1": -0.94,
+          "home2": 0.63,
+          "hotel1": 0.55,
+          "hotel2": 1.28,
+          "hotel3": 0.0,
+          "study": 0.43,
+          "lab": 0.0
+        },
+        "win": 8,
+        "loss": 4
+      },
+      "first": {
+        "macro_pp": 1.9955735819605218,
+        "scenes": {
+          "kitchen": 1.34,
+          "home1": 1.89,
+          "home2": 1.89,
+          "hotel1": 0.0,
+          "hotel2": 5.13,
+          "hotel3": -3.85,
+          "study": 5.13,
+          "lab": 4.44
+        },
+        "win": 41,
+        "loss": 13
+      }
+    }
+  },
+  "projective/low": {
+    "confidence": {
+      "support": {
+        "auc": 0.7266204376419431,
+        "aurc": 0.35226899188526,
+        "n": 1725,
+        "success": 888,
+        "top_0.5": {
+          "accepted": 862,
+          "wrong": 279,
+          "risk": 0.3236658932714617
+        },
+        "top_0.8": {
+          "accepted": 1380,
+          "wrong": 536,
+          "risk": 0.3884057971014493
+        }
+      },
+      "coverage": {
+        "auc": 0.7526760631599341,
+        "aurc": 0.3498920231312198,
+        "n": 1725,
+        "success": 888,
+        "top_0.5": {
+          "accepted": 862,
+          "wrong": 260,
+          "risk": 0.30162412993039445
+        },
+        "top_0.8": {
+          "accepted": 1380,
+          "wrong": 521,
+          "risk": 0.377536231884058
+        }
+      },
+      "agreement": {
+        "auc": 0.9261734853132703,
+        "aurc": 0.2042908180147816,
+        "n": 1725,
+        "success": 888,
+        "top_0.5": {
+          "accepted": 862,
+          "wrong": 114,
+          "risk": 0.13225058004640372
+        },
+        "top_0.8": {
+          "accepted": 1380,
+          "wrong": 493,
+          "risk": 0.3572463768115942
+        }
+      },
+      "coverage_x_agreement": {
+        "auc": 0.8335997287610191,
+        "aurc": 0.28677986387384086,
+        "n": 1725,
+        "success": 888,
+        "top_0.5": {
+          "accepted": 862,
+          "wrong": 197,
+          "risk": 0.228538283062645
+        },
+        "top_0.8": {
+          "accepted": 1380,
+          "wrong": 494,
+          "risk": 0.35797101449275365
+        }
+      }
+    },
+    "static_vs": {
+      "tcd": {
+        "macro_pp": 14.07119092884547,
+        "scenes": {
+          "kitchen": 8.59,
+          "home1": 11.31,
+          "home2": 5.41,
+          "hotel1": 20.0,
+          "hotel2": 13.04,
+          "hotel3": 23.81,
+          "study": 18.99,
+          "lab": 11.43
+        },
+        "win": 225,
+        "loss": 13
+      },
+      "support": {
+        "macro_pp": 14.06448673931521,
+        "scenes": {
+          "kitchen": 8.02,
+          "home1": 12.37,
+          "home2": 5.41,
+          "hotel1": 19.05,
+          "hotel2": 13.77,
+          "hotel3": 26.19,
+          "study": 17.72,
+          "lab": 10.0
+        },
+        "win": 220,
+        "loss": 12
+      },
+      "net": {
+        "macro_pp": 4.659651926779892,
+        "scenes": {
+          "kitchen": 1.53,
+          "home1": 2.12,
+          "home2": 1.35,
+          "hotel1": 2.86,
+          "hotel2": 3.62,
+          "hotel3": 11.9,
+          "study": 6.75,
+          "lab": 7.14
+        },
+        "win": 80,
+        "loss": 26
+      },
+      "fs": {
+        "macro_pp": 5.192218031574968,
+        "scenes": {
+          "kitchen": 0.76,
+          "home1": 3.53,
+          "home2": 0.45,
+          "hotel1": 1.43,
+          "hotel2": 5.07,
+          "hotel3": 14.29,
+          "study": 8.86,
+          "lab": 7.14
+        },
+        "win": 93,
+        "loss": 36
+      },
+      "full": {
+        "macro_pp": 1.9316877802270296,
+        "scenes": {
+          "kitchen": -0.38,
+          "home1": 3.18,
+          "home2": 0.9,
+          "hotel1": 1.9,
+          "hotel2": 0.0,
+          "hotel3": 9.52,
+          "study": -2.53,
+          "lab": 2.86
+        },
+        "win": 30,
+        "loss": 17
+      },
+      "first": {
+        "macro_pp": 6.012842541476036,
+        "scenes": {
+          "kitchen": 5.92,
+          "home1": 5.3,
+          "home2": 3.6,
+          "hotel1": 3.81,
+          "hotel2": 8.7,
+          "hotel3": 7.14,
+          "study": 5.06,
+          "lab": 8.57
+        },
+        "win": 136,
+        "loss": 41
+      }
+    }
+  },
+  "signed/match": {
+    "confidence": {
+      "support": {
+        "auc": 0.8670086655112652,
+        "aurc": 0.02356270506190287,
+        "n": 1279,
+        "success": 1154,
+        "top_0.5": {
+          "accepted": 639,
+          "wrong": 13,
+          "risk": 0.02034428794992175
+        },
+        "top_0.8": {
+          "accepted": 1023,
+          "wrong": 33,
+          "risk": 0.03225806451612903
+        }
+      },
+      "coverage": {
+        "auc": 0.8674800693240902,
+        "aurc": 0.027258601691234546,
+        "n": 1279,
+        "success": 1154,
+        "top_0.5": {
+          "accepted": 639,
+          "wrong": 15,
+          "risk": 0.023474178403755867
+        },
+        "top_0.8": {
+          "accepted": 1023,
+          "wrong": 32,
+          "risk": 0.03128054740957967
+        }
+      },
+      "agreement": {
+        "auc": 0.8956533795493934,
+        "aurc": 0.02703443753368114,
+        "n": 1279,
+        "success": 1154,
+        "top_0.5": {
+          "accepted": 639,
+          "wrong": 9,
+          "risk": 0.014084507042253521
+        },
+        "top_0.8": {
+          "accepted": 1023,
+          "wrong": 27,
+          "risk": 0.026392961876832845
+        }
+      },
+      "coverage_x_agreement": {
+        "auc": 0.8861351819757366,
+        "aurc": 0.02438942240418749,
+        "n": 1279,
+        "success": 1154,
+        "top_0.5": {
+          "accepted": 639,
+          "wrong": 14,
+          "risk": 0.02190923317683881
+        },
+        "top_0.8": {
+          "accepted": 1023,
+          "wrong": 25,
+          "risk": 0.024437927663734114
+        }
+      }
+    },
+    "static_vs": {
+      "tcd": {
+        "macro_pp": 3.9930697136437354,
+        "scenes": {
+          "kitchen": 1.11,
+          "home1": 1.89,
+          "home2": 1.89,
+          "hotel1": -0.55,
+          "hotel2": 2.56,
+          "hotel3": 7.69,
+          "study": 10.68,
+          "lab": 6.67
+        },
+        "win": 47,
+        "loss": 6
+      },
+      "support": {
+        "macro_pp": 3.453100497528368,
+        "scenes": {
+          "kitchen": 1.78,
+          "home1": 1.89,
+          "home2": 1.26,
+          "hotel1": -0.55,
+          "hotel2": 1.28,
+          "hotel3": 7.69,
+          "study": 9.83,
+          "lab": 4.44
+        },
+        "win": 44,
+        "loss": 5
+      },
+      "net": {
+        "macro_pp": 0.8905173223679757,
+        "scenes": {
+          "kitchen": 0.22,
+          "home1": -0.94,
+          "home2": -0.63,
+          "hotel1": -1.1,
+          "hotel2": 0.0,
+          "hotel3": 0.0,
+          "study": 5.13,
+          "lab": 4.44
+        },
+        "win": 22,
+        "loss": 11
+      },
+      "fs": {
+        "macro_pp": 0.7508291669110267,
+        "scenes": {
+          "kitchen": 0.89,
+          "home1": -1.89,
+          "home2": 0.63,
+          "hotel1": -0.55,
+          "hotel2": -1.28,
+          "hotel3": 0.0,
+          "study": 5.98,
+          "lab": 2.22
+        },
+        "win": 28,
+        "loss": 12
+      },
+      "full": {
+        "macro_pp": 1.0157059921210854,
+        "scenes": {
+          "kitchen": 0.0,
+          "home1": -1.89,
+          "home2": 1.26,
+          "hotel1": 0.55,
+          "hotel2": 0.0,
+          "hotel3": 3.85,
+          "study": 2.14,
+          "lab": 2.22
+        },
+        "win": 10,
+        "loss": 2
+      },
+      "first": {
+        "macro_pp": 1.42245192766267,
+        "scenes": {
+          "kitchen": 0.45,
+          "home1": 0.0,
+          "home2": 0.63,
+          "hotel1": -0.55,
+          "hotel2": 5.13,
+          "hotel3": 0.0,
+          "study": 1.28,
+          "lab": 4.44
+        },
+        "win": 27,
+        "loss": 16
+      }
+    }
+  },
+  "signed/low": {
+    "confidence": {
+      "support": {
+        "auc": 0.6954412990324592,
+        "aurc": 0.31554480074472196,
+        "n": 1725,
+        "success": 1001,
+        "top_0.5": {
+          "accepted": 862,
+          "wrong": 244,
+          "risk": 0.28306264501160094
+        },
+        "top_0.8": {
+          "accepted": 1380,
+          "wrong": 459,
+          "risk": 0.33260869565217394
+        }
+      },
+      "coverage": {
+        "auc": 0.7111231310126338,
+        "aurc": 0.3175729850823659,
+        "n": 1725,
+        "success": 1001,
+        "top_0.5": {
+          "accepted": 862,
+          "wrong": 236,
+          "risk": 0.2737819025522042
+        },
+        "top_0.8": {
+          "accepted": 1380,
+          "wrong": 446,
+          "risk": 0.32318840579710145
+        }
+      },
+      "agreement": {
+        "auc": 0.8916580656912149,
+        "aurc": 0.18435541971291042,
+        "n": 1725,
+        "success": 1001,
+        "top_0.5": {
+          "accepted": 862,
+          "wrong": 112,
+          "risk": 0.12993039443155452
+        },
+        "top_0.8": {
+          "accepted": 1380,
+          "wrong": 381,
+          "risk": 0.27608695652173915
+        }
+      },
+      "coverage_x_agreement": {
+        "auc": 0.7969088922127596,
+        "aurc": 0.2570200633272198,
+        "n": 1725,
+        "success": 1001,
+        "top_0.5": {
+          "accepted": 862,
+          "wrong": 184,
+          "risk": 0.21345707656612528
+        },
+        "top_0.8": {
+          "accepted": 1380,
+          "wrong": 401,
+          "risk": 0.29057971014492756
+        }
+      }
+    },
+    "static_vs": {
+      "tcd": {
+        "macro_pp": 14.25716594212211,
+        "scenes": {
+          "kitchen": 11.07,
+          "home1": 11.31,
+          "home2": 6.31,
+          "hotel1": 23.33,
+          "hotel2": 12.32,
+          "hotel3": 19.05,
+          "study": 20.68,
+          "lab": 10.0
+        },
+        "win": 252,
+        "loss": 18
+      },
+      "support": {
+        "macro_pp": 13.957562528080466,
+        "scenes": {
+          "kitchen": 12.21,
+          "home1": 11.66,
+          "home2": 6.31,
+          "hotel1": 22.86,
+          "hotel2": 11.59,
+          "hotel3": 19.05,
+          "study": 19.41,
+          "lab": 8.57
+        },
+        "win": 252,
+        "loss": 17
+      },
+      "net": {
+        "macro_pp": 3.5796469049091453,
+        "scenes": {
+          "kitchen": 1.91,
+          "home1": 1.41,
+          "home2": 0.45,
+          "hotel1": 0.0,
+          "hotel2": 3.62,
+          "hotel3": 9.52,
+          "study": 8.86,
+          "lab": 2.86
+        },
+        "win": 88,
+        "loss": 41
+      },
+      "fs": {
+        "macro_pp": 3.8205123082808035,
+        "scenes": {
+          "kitchen": 0.57,
+          "home1": 4.59,
+          "home2": 2.25,
+          "hotel1": 0.0,
+          "hotel2": 2.9,
+          "hotel3": 11.9,
+          "study": 5.49,
+          "lab": 2.86
+        },
+        "win": 96,
+        "loss": 51
+      },
+      "full": {
+        "macro_pp": 1.6424618432114797,
+        "scenes": {
+          "kitchen": 1.91,
+          "home1": 1.06,
+          "home2": 1.35,
+          "hotel1": -0.48,
+          "hotel2": 0.72,
+          "hotel3": 7.14,
+          "study": 0.0,
+          "lab": 1.43
+        },
+        "win": 33,
+        "loss": 13
+      },
+      "first": {
+        "macro_pp": 1.9386951892285107,
+        "scenes": {
+          "kitchen": 2.67,
+          "home1": 1.41,
+          "home2": 0.0,
+          "hotel1": 0.48,
+          "hotel2": 4.35,
+          "hotel3": 2.38,
+          "study": 4.22,
+          "lab": 0.0
+        },
+        "win": 90,
+        "loss": 54
+      }
+    }
+  },
+  "eth/one": {
+    "confidence": {
+      "support": {
+        "auc": 0.998959958398336,
+        "aurc": 0.005453587524191554,
+        "n": 713,
+        "success": 641,
+        "top_0.5": {
+          "accepted": 356,
+          "wrong": 0,
+          "risk": 0.0
+        },
+        "top_0.8": {
+          "accepted": 570,
+          "wrong": 0,
+          "risk": 0.0
+        }
+      },
+      "coverage": {
+        "auc": 0.998959958398336,
+        "aurc": 0.005453587524191554,
+        "n": 713,
+        "success": 641,
+        "top_0.5": {
+          "accepted": 356,
+          "wrong": 0,
+          "risk": 0.0
+        },
+        "top_0.8": {
+          "accepted": 570,
+          "wrong": 0,
+          "risk": 0.0
+        }
+      },
+      "agreement": {
+        "auc": 0.9344990466285318,
+        "aurc": 0.015393955001795087,
+        "n": 713,
+        "success": 641,
+        "top_0.5": {
+          "accepted": 356,
+          "wrong": 5,
+          "risk": 0.014044943820224719
+        },
+        "top_0.8": {
+          "accepted": 570,
+          "wrong": 10,
+          "risk": 0.017543859649122806
+        }
+      },
+      "coverage_x_agreement": {
+        "auc": 0.9987432830646559,
+        "aurc": 0.005474561491298787,
+        "n": 713,
+        "success": 641,
+        "top_0.5": {
+          "accepted": 356,
+          "wrong": 0,
+          "risk": 0.0
+        },
+        "top_0.8": {
+          "accepted": 570,
+          "wrong": 0,
+          "risk": 0.0
+        }
+      }
+    }
+  },
+  "eth/many": {
+    "confidence": {
+      "support": {
+        "auc": 0.9986467236467237,
+        "aurc": 0.004473740477115914,
+        "n": 713,
+        "success": 648,
+        "top_0.5": {
+          "accepted": 356,
+          "wrong": 0,
+          "risk": 0.0
+        },
+        "top_0.8": {
+          "accepted": 570,
+          "wrong": 0,
+          "risk": 0.0
+        }
+      },
+      "coverage": {
+        "auc": 0.9986467236467237,
+        "aurc": 0.004473740477115914,
+        "n": 713,
+        "success": 648,
+        "top_0.5": {
+          "accepted": 356,
+          "wrong": 0,
+          "risk": 0.0
+        },
+        "top_0.8": {
+          "accepted": 570,
+          "wrong": 0,
+          "risk": 0.0
+        }
+      },
+      "agreement": {
+        "auc": 0.964957264957265,
+        "aurc": 0.008771368586476152,
+        "n": 713,
+        "success": 648,
+        "top_0.5": {
+          "accepted": 356,
+          "wrong": 1,
+          "risk": 0.0028089887640449437
+        },
+        "top_0.8": {
+          "accepted": 570,
+          "wrong": 5,
+          "risk": 0.008771929824561403
+        }
+      },
+      "coverage_x_agreement": {
+        "auc": 0.9978632478632479,
+        "aurc": 0.004542866241854594,
+        "n": 713,
+        "success": 648,
+        "top_0.5": {
+          "accepted": 356,
+          "wrong": 0,
+          "risk": 0.0
+        },
+        "top_0.8": {
+          "accepted": 570,
+          "wrong": 0,
+          "risk": 0.0
+        }
+      }
+    }
+  }
+}

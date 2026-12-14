@@ -1,0 +1,14 @@
+{
+  "frontend": "projective",
+  "sha256": {
+    "audit/indoor.py": "cc6f5f51e8ae045c1282f29578f5c33ff6f1902f6059810ba833bc930c9f8881",
+    "audit/indoor_data.py": "a660d9d2d77efbc0933e71dd4e9aefb984e16c53831a72a1171be03314da0765",
+    "audit/author_control.py": "373176c55096603c05fc30de16f4efe28d6e04294156c5bbd9f97fda4bc7e31b",
+    "audit/plus_reference.json": "ac1d920c910302260a8a866643660e5da44e63f5e2100034f28867f7679b61d1",
+    "audit/out/indoor_protocol.sha256": "f9527699cf47273f1fb854e0580040657eb2068479a6243b521b9f7e3219d203",
+    "src/registration_v2.py": "74ce29816a17f4fde8d608a18ae6de90dc71de72499da9a9d39dfcda528eb246",
+    "src/solvers.py": "ded7ca24851e8411f7802609bbcf19777944fd70bccec9bd9f46bc35dcc23475",
+    "src/doppelgangers_3d.py": "a5ecf95eb63accd95186b167449f2cc3b1f8fbe90ed02b4d8525bee591bb7818",
+    "src/features_gpu.py": "b9b098319a02e70efc05310e70fb7b95649d9ad7ea1b509061b74f99d6ff68fd"
+  }
+}

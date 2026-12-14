@@ -1,11 +1,7 @@
 __pycache__/
 .ruff_cache/
 .pytest_cache/
+# Public datasets: scripts/download_eth.py, audit/get_3dmatch.py, audit/get_lomatch.py
 data/
-results/
 audit/.notes/
-# Generated outputs. Only the small files that the code verifies at run time are tracked.
-audit/out/*
-!audit/out/indoor_protocol.sha256
-!audit/out/3dmatch_manifest.json
-!audit/out/3dlomatch_manifest.json
+audit/out/*.log

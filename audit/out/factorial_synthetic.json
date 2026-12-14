@@ -1,0 +1,101 @@
+{
+  "ablate/A": {
+    "n": 100,
+    "mismatch": 0,
+    "oracle": 99,
+    "support": 1,
+    "rarity_only": 98,
+    "penalty_only": 1,
+    "both": 99
+  },
+  "ablate/B": {
+    "n": 100,
+    "mismatch": 0,
+    "oracle": 98,
+    "support": 87,
+    "rarity_only": 97,
+    "penalty_only": 88,
+    "both": 98
+  },
+  "paired/independent": {
+    "n": 100,
+    "mismatch": 0,
+    "oracle": 83,
+    "support": 66,
+    "rarity_only": 80,
+    "penalty_only": 66,
+    "both": 83
+  },
+  "paired/grid": {
+    "n": 60,
+    "mismatch": 0,
+    "oracle": 55,
+    "support": 55,
+    "rarity_only": 55,
+    "penalty_only": 55,
+    "both": 55
+  },
+  "paired/both": {
+    "n": 60,
+    "mismatch": 0,
+    "oracle": 46,
+    "support": 46,
+    "rarity_only": 46,
+    "penalty_only": 46,
+    "both": 46
+  },
+  "anchor/A0": {
+    "n": 50,
+    "mismatch": 0,
+    "oracle": 50,
+    "support": 0,
+    "rarity_only": 0,
+    "penalty_only": 0,
+    "both": 0
+  },
+  "anchor/A27": {
+    "n": 50,
+    "mismatch": 0,
+    "oracle": 50,
+    "support": 0,
+    "rarity_only": 0,
+    "penalty_only": 0,
+    "both": 9
+  },
+  "anchor/A55": {
+    "n": 50,
+    "mismatch": 0,
+    "oracle": 50,
+    "support": 0,
+    "rarity_only": 15,
+    "penalty_only": 0,
+    "both": 47
+  },
+  "anchor/A109": {
+    "n": 50,
+    "mismatch": 0,
+    "oracle": 50,
+    "support": 0,
+    "rarity_only": 50,
+    "penalty_only": 0,
+    "both": 50
+  },
+  "anchor/Ashift": {
+    "n": 50,
+    "mismatch": 0,
+    "oracle": 50,
+    "support": 0,
+    "rarity_only": 0,
+    "penalty_only": 0,
+    "both": 0
+  },
+  "anchor/Asi": {
+    "n": 50,
+    "mismatch": 0,
+    "oracle": 50,
+    "support": 0,
+    "rarity_only": 50,
+    "penalty_only": 0,
+    "both": 50
+  }
+}

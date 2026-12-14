@@ -1,0 +1,2526 @@
+{
+  "match": {
+    "all": {
+      "n": 1279,
+      "success": {
+        "logdet": 1187,
+        "soft": 1191,
+        "discounted": 1181,
+        "spectral": 1175,
+        "greedy": 1189,
+        "degree": 1162,
+        "rarity": 1171,
+        "balance_seed": 1185,
+        "balance_fit": 1186,
+        "balance_four": 1187,
+        "balance_random": 1186,
+        "random": 1129,
+        "shift_origin_10": 1177,
+        "any": 1221
+      },
+      "vs_logdet": {
+        "soft": {
+          "n": 1279,
+          "both": 1184,
+          "win": 7,
+          "loss": 3,
+          "neither": 85,
+          "delta_pp": 0.3127443315089914,
+          "pair_iid_exact_p": 0.34375
+        },
+        "discounted": {
+          "n": 1279,
+          "both": 1178,
+          "win": 3,
+          "loss": 9,
+          "neither": 89,
+          "delta_pp": -0.4691164972634871,
+          "pair_iid_exact_p": 0.14599609375
+        },
+        "spectral": {
+          "n": 1279,
+          "both": 1173,
+          "win": 2,
+          "loss": 14,
+          "neither": 90,
+          "delta_pp": -0.9382329945269742,
+          "pair_iid_exact_p": 0.004180908203125
+        },
+        "greedy": {
+          "n": 1279,
+          "both": 1182,
+          "win": 7,
+          "loss": 5,
+          "neither": 85,
+          "delta_pp": 0.1563721657544957,
+          "pair_iid_exact_p": 0.7744140625
+        },
+        "degree": {
+          "n": 1279,
+          "both": 1158,
+          "win": 4,
+          "loss": 29,
+          "neither": 88,
+          "delta_pp": -1.9546520719311962,
+          "pair_iid_exact_p": 1.0928604751825333e-05
+        },
+        "rarity": {
+          "n": 1279,
+          "both": 1162,
+          "win": 9,
+          "loss": 25,
+          "neither": 83,
+          "delta_pp": -1.2509773260359656,
+          "pair_iid_exact_p": 0.00904118549078703
+        },
+        "balance_seed": {
+          "n": 1279,
+          "both": 1181,
+          "win": 4,
+          "loss": 6,
+          "neither": 88,
+          "delta_pp": -0.1563721657544957,
+          "pair_iid_exact_p": 0.75390625
+        },
+        "balance_fit": {
+          "n": 1279,
+          "both": 1185,
+          "win": 1,
+          "loss": 2,
+          "neither": 91,
+          "delta_pp": -0.07818608287724785,
+          "pair_iid_exact_p": 1.0
+        },
+        "balance_four": {
+          "n": 1279,
+          "both": 1181,
+          "win": 6,
+          "loss": 6,
+          "neither": 86,
+          "delta_pp": 0.0,
+          "pair_iid_exact_p": 1.0
+        },
+        "balance_random": {
+          "n": 1279,
+          "both": 1183,
+          "win": 3,
+          "loss": 4,
+          "neither": 89,
+          "delta_pp": -0.07818608287724785,
+          "pair_iid_exact_p": 1.0
+        },
+        "random": {
+          "n": 1279,
+          "both": 1123,
+          "win": 6,
+          "loss": 64,
+          "neither": 86,
+          "delta_pp": -4.534792806880375,
+          "pair_iid_exact_p": 2.44272646814786e-13
+        },
+        "shift_origin_10": {
+          "n": 1279,
+          "both": 1175,
+          "win": 2,
+          "loss": 12,
+          "neither": 90,
+          "delta_pp": -0.7818608287724785,
+          "pair_iid_exact_p": 0.012939453125
+        },
+        "any": {
+          "n": 1279,
+          "both": 1187,
+          "win": 34,
+          "loss": 0,
+          "neither": 58,
+          "delta_pp": 2.6583268178264268,
+          "pair_iid_exact_p": 1.1641532182693481e-10
+        }
+      }
+    },
+    "scenes": {
+      "kitchen": {
+        "n": 449,
+        "success": {
+          "logdet": 442,
+          "soft": 443,
+          "discounted": 442,
+          "spectral": 440,
+          "greedy": 443,
+          "degree": 441,
+          "rarity": 437,
+          "balance_seed": 442,
+          "balance_fit": 443,
+          "balance_four": 443,
+          "balance_random": 442,
+          "random": 435,
+          "shift_origin_10": 442,
+          "any": 445
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 449,
+            "both": 442,
+            "win": 1,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.22271714922049,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 449,
+            "both": 442,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "spectral": {
+            "n": 449,
+            "both": 439,
+            "win": 1,
+            "loss": 3,
+            "neither": 6,
+            "delta_pp": -0.44543429844098,
+            "pair_iid_exact_p": 0.625
+          },
+          "greedy": {
+            "n": 449,
+            "both": 442,
+            "win": 1,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.22271714922049,
+            "pair_iid_exact_p": 1.0
+          },
+          "degree": {
+            "n": 449,
+            "both": 440,
+            "win": 1,
+            "loss": 2,
+            "neither": 6,
+            "delta_pp": -0.22271714922049,
+            "pair_iid_exact_p": 1.0
+          },
+          "rarity": {
+            "n": 449,
+            "both": 436,
+            "win": 1,
+            "loss": 6,
+            "neither": 6,
+            "delta_pp": -1.1135857461024499,
+            "pair_iid_exact_p": 0.125
+          },
+          "balance_seed": {
+            "n": 449,
+            "both": 442,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_fit": {
+            "n": 449,
+            "both": 442,
+            "win": 1,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.22271714922049,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 449,
+            "both": 442,
+            "win": 1,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.22271714922049,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 449,
+            "both": 442,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 449,
+            "both": 434,
+            "win": 1,
+            "loss": 8,
+            "neither": 6,
+            "delta_pp": -1.55902004454343,
+            "pair_iid_exact_p": 0.0390625
+          },
+          "shift_origin_10": {
+            "n": 449,
+            "both": 441,
+            "win": 1,
+            "loss": 1,
+            "neither": 6,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 449,
+            "both": 442,
+            "win": 3,
+            "loss": 0,
+            "neither": 4,
+            "delta_pp": 0.6681514476614699,
+            "pair_iid_exact_p": 0.25
+          }
+        }
+      },
+      "home1": {
+        "n": 106,
+        "success": {
+          "logdet": 98,
+          "soft": 99,
+          "discounted": 96,
+          "spectral": 98,
+          "greedy": 97,
+          "degree": 98,
+          "rarity": 97,
+          "balance_seed": 98,
+          "balance_fit": 98,
+          "balance_four": 98,
+          "balance_random": 98,
+          "random": 95,
+          "shift_origin_10": 97,
+          "any": 104
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 106,
+            "both": 98,
+            "win": 1,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.9433962264150944,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 106,
+            "both": 96,
+            "win": 0,
+            "loss": 2,
+            "neither": 8,
+            "delta_pp": -1.8867924528301887,
+            "pair_iid_exact_p": 0.5
+          },
+          "spectral": {
+            "n": 106,
+            "both": 98,
+            "win": 0,
+            "loss": 0,
+            "neither": 8,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "greedy": {
+            "n": 106,
+            "both": 97,
+            "win": 0,
+            "loss": 1,
+            "neither": 8,
+            "delta_pp": -0.9433962264150944,
+            "pair_iid_exact_p": 1.0
+          },
+          "degree": {
+            "n": 106,
+            "both": 97,
+            "win": 1,
+            "loss": 1,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "rarity": {
+            "n": 106,
+            "both": 95,
+            "win": 2,
+            "loss": 3,
+            "neither": 6,
+            "delta_pp": -0.9433962264150944,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_seed": {
+            "n": 106,
+            "both": 98,
+            "win": 0,
+            "loss": 0,
+            "neither": 8,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_fit": {
+            "n": 106,
+            "both": 98,
+            "win": 0,
+            "loss": 0,
+            "neither": 8,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 106,
+            "both": 98,
+            "win": 0,
+            "loss": 0,
+            "neither": 8,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 106,
+            "both": 98,
+            "win": 0,
+            "loss": 0,
+            "neither": 8,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 106,
+            "both": 94,
+            "win": 1,
+            "loss": 4,
+            "neither": 7,
+            "delta_pp": -2.830188679245283,
+            "pair_iid_exact_p": 0.375
+          },
+          "shift_origin_10": {
+            "n": 106,
+            "both": 97,
+            "win": 0,
+            "loss": 1,
+            "neither": 8,
+            "delta_pp": -0.9433962264150944,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 106,
+            "both": 98,
+            "win": 6,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 5.660377358490566,
+            "pair_iid_exact_p": 0.03125
+          }
+        }
+      },
+      "home2": {
+        "n": 159,
+        "success": {
+          "logdet": 132,
+          "soft": 134,
+          "discounted": 130,
+          "spectral": 130,
+          "greedy": 130,
+          "degree": 129,
+          "rarity": 128,
+          "balance_seed": 130,
+          "balance_fit": 132,
+          "balance_four": 132,
+          "balance_random": 133,
+          "random": 120,
+          "shift_origin_10": 131,
+          "any": 141
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 159,
+            "both": 131,
+            "win": 3,
+            "loss": 1,
+            "neither": 24,
+            "delta_pp": 1.2578616352201257,
+            "pair_iid_exact_p": 0.625
+          },
+          "discounted": {
+            "n": 159,
+            "both": 129,
+            "win": 1,
+            "loss": 3,
+            "neither": 26,
+            "delta_pp": -1.2578616352201257,
+            "pair_iid_exact_p": 0.625
+          },
+          "spectral": {
+            "n": 159,
+            "both": 129,
+            "win": 1,
+            "loss": 3,
+            "neither": 26,
+            "delta_pp": -1.2578616352201257,
+            "pair_iid_exact_p": 0.625
+          },
+          "greedy": {
+            "n": 159,
+            "both": 129,
+            "win": 1,
+            "loss": 3,
+            "neither": 26,
+            "delta_pp": -1.2578616352201257,
+            "pair_iid_exact_p": 0.625
+          },
+          "degree": {
+            "n": 159,
+            "both": 128,
+            "win": 1,
+            "loss": 4,
+            "neither": 26,
+            "delta_pp": -1.8867924528301887,
+            "pair_iid_exact_p": 0.375
+          },
+          "rarity": {
+            "n": 159,
+            "both": 127,
+            "win": 1,
+            "loss": 5,
+            "neither": 26,
+            "delta_pp": -2.5157232704402515,
+            "pair_iid_exact_p": 0.21875
+          },
+          "balance_seed": {
+            "n": 159,
+            "both": 130,
+            "win": 0,
+            "loss": 2,
+            "neither": 27,
+            "delta_pp": -1.2578616352201257,
+            "pair_iid_exact_p": 0.5
+          },
+          "balance_fit": {
+            "n": 159,
+            "both": 132,
+            "win": 0,
+            "loss": 0,
+            "neither": 27,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 159,
+            "both": 131,
+            "win": 1,
+            "loss": 1,
+            "neither": 26,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 159,
+            "both": 132,
+            "win": 1,
+            "loss": 0,
+            "neither": 26,
+            "delta_pp": 0.6289308176100629,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 159,
+            "both": 120,
+            "win": 0,
+            "loss": 12,
+            "neither": 27,
+            "delta_pp": -7.547169811320755,
+            "pair_iid_exact_p": 0.00048828125
+          },
+          "shift_origin_10": {
+            "n": 159,
+            "both": 130,
+            "win": 1,
+            "loss": 2,
+            "neither": 26,
+            "delta_pp": -0.6289308176100629,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 159,
+            "both": 132,
+            "win": 9,
+            "loss": 0,
+            "neither": 18,
+            "delta_pp": 5.660377358490566,
+            "pair_iid_exact_p": 0.00390625
+          }
+        }
+      },
+      "hotel1": {
+        "n": 182,
+        "success": {
+          "logdet": 176,
+          "soft": 176,
+          "discounted": 176,
+          "spectral": 174,
+          "greedy": 176,
+          "degree": 175,
+          "rarity": 172,
+          "balance_seed": 173,
+          "balance_fit": 176,
+          "balance_four": 173,
+          "balance_random": 175,
+          "random": 169,
+          "shift_origin_10": 175,
+          "any": 176
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 182,
+            "both": 176,
+            "win": 0,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 182,
+            "both": 176,
+            "win": 0,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "spectral": {
+            "n": 182,
+            "both": 174,
+            "win": 0,
+            "loss": 2,
+            "neither": 6,
+            "delta_pp": -1.098901098901099,
+            "pair_iid_exact_p": 0.5
+          },
+          "greedy": {
+            "n": 182,
+            "both": 176,
+            "win": 0,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "degree": {
+            "n": 182,
+            "both": 175,
+            "win": 0,
+            "loss": 1,
+            "neither": 6,
+            "delta_pp": -0.5494505494505495,
+            "pair_iid_exact_p": 1.0
+          },
+          "rarity": {
+            "n": 182,
+            "both": 172,
+            "win": 0,
+            "loss": 4,
+            "neither": 6,
+            "delta_pp": -2.197802197802198,
+            "pair_iid_exact_p": 0.125
+          },
+          "balance_seed": {
+            "n": 182,
+            "both": 173,
+            "win": 0,
+            "loss": 3,
+            "neither": 6,
+            "delta_pp": -1.6483516483516483,
+            "pair_iid_exact_p": 0.25
+          },
+          "balance_fit": {
+            "n": 182,
+            "both": 176,
+            "win": 0,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 182,
+            "both": 173,
+            "win": 0,
+            "loss": 3,
+            "neither": 6,
+            "delta_pp": -1.6483516483516483,
+            "pair_iid_exact_p": 0.25
+          },
+          "balance_random": {
+            "n": 182,
+            "both": 175,
+            "win": 0,
+            "loss": 1,
+            "neither": 6,
+            "delta_pp": -0.5494505494505495,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 182,
+            "both": 169,
+            "win": 0,
+            "loss": 7,
+            "neither": 6,
+            "delta_pp": -3.8461538461538463,
+            "pair_iid_exact_p": 0.015625
+          },
+          "shift_origin_10": {
+            "n": 182,
+            "both": 175,
+            "win": 0,
+            "loss": 1,
+            "neither": 6,
+            "delta_pp": -0.5494505494505495,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 182,
+            "both": 176,
+            "win": 0,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          }
+        }
+      },
+      "hotel2": {
+        "n": 78,
+        "success": {
+          "logdet": 71,
+          "soft": 72,
+          "discounted": 69,
+          "spectral": 71,
+          "greedy": 71,
+          "degree": 67,
+          "rarity": 69,
+          "balance_seed": 71,
+          "balance_fit": 71,
+          "balance_four": 71,
+          "balance_random": 70,
+          "random": 64,
+          "shift_origin_10": 69,
+          "any": 72
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 78,
+            "both": 71,
+            "win": 1,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 1.2820512820512822,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 78,
+            "both": 69,
+            "win": 0,
+            "loss": 2,
+            "neither": 7,
+            "delta_pp": -2.5641025641025643,
+            "pair_iid_exact_p": 0.5
+          },
+          "spectral": {
+            "n": 78,
+            "both": 71,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "greedy": {
+            "n": 78,
+            "both": 70,
+            "win": 1,
+            "loss": 1,
+            "neither": 6,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "degree": {
+            "n": 78,
+            "both": 67,
+            "win": 0,
+            "loss": 4,
+            "neither": 7,
+            "delta_pp": -5.128205128205129,
+            "pair_iid_exact_p": 0.125
+          },
+          "rarity": {
+            "n": 78,
+            "both": 68,
+            "win": 1,
+            "loss": 3,
+            "neither": 6,
+            "delta_pp": -2.5641025641025643,
+            "pair_iid_exact_p": 0.625
+          },
+          "balance_seed": {
+            "n": 78,
+            "both": 71,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_fit": {
+            "n": 78,
+            "both": 71,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 78,
+            "both": 71,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 78,
+            "both": 70,
+            "win": 0,
+            "loss": 1,
+            "neither": 7,
+            "delta_pp": -1.2820512820512822,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 78,
+            "both": 64,
+            "win": 0,
+            "loss": 7,
+            "neither": 7,
+            "delta_pp": -8.974358974358974,
+            "pair_iid_exact_p": 0.015625
+          },
+          "shift_origin_10": {
+            "n": 78,
+            "both": 69,
+            "win": 0,
+            "loss": 2,
+            "neither": 7,
+            "delta_pp": -2.5641025641025643,
+            "pair_iid_exact_p": 0.5
+          },
+          "any": {
+            "n": 78,
+            "both": 71,
+            "win": 1,
+            "loss": 0,
+            "neither": 6,
+            "delta_pp": 1.2820512820512822,
+            "pair_iid_exact_p": 1.0
+          }
+        }
+      },
+      "hotel3": {
+        "n": 26,
+        "success": {
+          "logdet": 24,
+          "soft": 25,
+          "discounted": 23,
+          "spectral": 24,
+          "greedy": 24,
+          "degree": 24,
+          "rarity": 24,
+          "balance_seed": 24,
+          "balance_fit": 24,
+          "balance_four": 24,
+          "balance_random": 24,
+          "random": 24,
+          "shift_origin_10": 23,
+          "any": 25
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 26,
+            "both": 24,
+            "win": 1,
+            "loss": 0,
+            "neither": 1,
+            "delta_pp": 3.8461538461538463,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 26,
+            "both": 23,
+            "win": 0,
+            "loss": 1,
+            "neither": 2,
+            "delta_pp": -3.8461538461538463,
+            "pair_iid_exact_p": 1.0
+          },
+          "spectral": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "greedy": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "degree": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "rarity": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_seed": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_fit": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 26,
+            "both": 24,
+            "win": 0,
+            "loss": 0,
+            "neither": 2,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "shift_origin_10": {
+            "n": 26,
+            "both": 23,
+            "win": 0,
+            "loss": 1,
+            "neither": 2,
+            "delta_pp": -3.8461538461538463,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 26,
+            "both": 24,
+            "win": 1,
+            "loss": 0,
+            "neither": 1,
+            "delta_pp": 3.8461538461538463,
+            "pair_iid_exact_p": 1.0
+          }
+        }
+      },
+      "study": {
+        "n": 234,
+        "success": {
+          "logdet": 206,
+          "soft": 204,
+          "discounted": 207,
+          "spectral": 200,
+          "greedy": 210,
+          "degree": 190,
+          "rarity": 206,
+          "balance_seed": 209,
+          "balance_fit": 204,
+          "balance_four": 208,
+          "balance_random": 206,
+          "random": 187,
+          "shift_origin_10": 202,
+          "any": 216
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 234,
+            "both": 204,
+            "win": 0,
+            "loss": 2,
+            "neither": 28,
+            "delta_pp": -0.8547008547008547,
+            "pair_iid_exact_p": 0.5
+          },
+          "discounted": {
+            "n": 234,
+            "both": 205,
+            "win": 2,
+            "loss": 1,
+            "neither": 26,
+            "delta_pp": 0.42735042735042733,
+            "pair_iid_exact_p": 1.0
+          },
+          "spectral": {
+            "n": 234,
+            "both": 200,
+            "win": 0,
+            "loss": 6,
+            "neither": 28,
+            "delta_pp": -2.5641025641025643,
+            "pair_iid_exact_p": 0.03125
+          },
+          "greedy": {
+            "n": 234,
+            "both": 206,
+            "win": 4,
+            "loss": 0,
+            "neither": 24,
+            "delta_pp": 1.7094017094017093,
+            "pair_iid_exact_p": 0.125
+          },
+          "degree": {
+            "n": 234,
+            "both": 189,
+            "win": 1,
+            "loss": 17,
+            "neither": 27,
+            "delta_pp": -6.837606837606837,
+            "pair_iid_exact_p": 0.00014495849609375
+          },
+          "rarity": {
+            "n": 234,
+            "both": 202,
+            "win": 4,
+            "loss": 4,
+            "neither": 24,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_seed": {
+            "n": 234,
+            "both": 205,
+            "win": 4,
+            "loss": 1,
+            "neither": 24,
+            "delta_pp": 1.2820512820512822,
+            "pair_iid_exact_p": 0.375
+          },
+          "balance_fit": {
+            "n": 234,
+            "both": 204,
+            "win": 0,
+            "loss": 2,
+            "neither": 28,
+            "delta_pp": -0.8547008547008547,
+            "pair_iid_exact_p": 0.5
+          },
+          "balance_four": {
+            "n": 234,
+            "both": 204,
+            "win": 4,
+            "loss": 2,
+            "neither": 24,
+            "delta_pp": 0.8547008547008547,
+            "pair_iid_exact_p": 0.6875
+          },
+          "balance_random": {
+            "n": 234,
+            "both": 204,
+            "win": 2,
+            "loss": 2,
+            "neither": 26,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 234,
+            "both": 185,
+            "win": 2,
+            "loss": 21,
+            "neither": 26,
+            "delta_pp": -8.11965811965812,
+            "pair_iid_exact_p": 6.604194641113281e-05
+          },
+          "shift_origin_10": {
+            "n": 234,
+            "both": 202,
+            "win": 0,
+            "loss": 4,
+            "neither": 28,
+            "delta_pp": -1.7094017094017093,
+            "pair_iid_exact_p": 0.125
+          },
+          "any": {
+            "n": 234,
+            "both": 206,
+            "win": 10,
+            "loss": 0,
+            "neither": 18,
+            "delta_pp": 4.273504273504273,
+            "pair_iid_exact_p": 0.001953125
+          }
+        }
+      },
+      "lab": {
+        "n": 45,
+        "success": {
+          "logdet": 38,
+          "soft": 38,
+          "discounted": 38,
+          "spectral": 38,
+          "greedy": 38,
+          "degree": 38,
+          "rarity": 38,
+          "balance_seed": 38,
+          "balance_fit": 38,
+          "balance_four": 38,
+          "balance_random": 38,
+          "random": 35,
+          "shift_origin_10": 38,
+          "any": 42
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "spectral": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "greedy": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "degree": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "rarity": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_seed": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_fit": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 45,
+            "both": 33,
+            "win": 2,
+            "loss": 5,
+            "neither": 5,
+            "delta_pp": -6.666666666666667,
+            "pair_iid_exact_p": 0.453125
+          },
+          "shift_origin_10": {
+            "n": 45,
+            "both": 38,
+            "win": 0,
+            "loss": 0,
+            "neither": 7,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 45,
+            "both": 38,
+            "win": 4,
+            "loss": 0,
+            "neither": 3,
+            "delta_pp": 8.88888888888889,
+            "pair_iid_exact_p": 0.125
+          }
+        }
+      }
+    },
+    "macro": {
+      "logdet": 0.9080349257299083,
+      "soft": 0.9164067748353583,
+      "discounted": 0.8966254756412129,
+      "spectral": 0.9013270512340773,
+      "greedy": 0.9076985019761421,
+      "degree": 0.8897539605832667,
+      "rarity": 0.8963666632238301,
+      "balance_seed": 0.9060047232280077,
+      "balance_fit": 0.9072449460980578,
+      "balance_four": 0.9073212586743704,
+      "balance_random": 0.9065317119625436,
+      "random": 0.8586059055524744,
+      "shift_origin_10": 0.8952331310884911,
+      "any": 0.9458843062989595
+    }
+  },
+  "low": {
+    "all": {
+      "n": 1726,
+      "success": {
+        "logdet": 1112,
+        "soft": 1121,
+        "discounted": 1057,
+        "spectral": 1060,
+        "greedy": 1108,
+        "degree": 1032,
+        "rarity": 1014,
+        "balance_seed": 1114,
+        "balance_fit": 1111,
+        "balance_four": 1110,
+        "balance_random": 1114,
+        "random": 906,
+        "shift_origin_10": 1099,
+        "any": 1215
+      },
+      "vs_logdet": {
+        "soft": {
+          "n": 1726,
+          "both": 1099,
+          "win": 22,
+          "loss": 13,
+          "neither": 592,
+          "delta_pp": 0.5214368482039398,
+          "pair_iid_exact_p": 0.175465248990804
+        },
+        "discounted": {
+          "n": 1726,
+          "both": 1051,
+          "win": 6,
+          "loss": 61,
+          "neither": 608,
+          "delta_pp": -3.186558516801854,
+          "pair_iid_exact_p": 1.4944372779199244e-12
+        },
+        "spectral": {
+          "n": 1726,
+          "both": 1045,
+          "win": 15,
+          "loss": 67,
+          "neither": 599,
+          "delta_pp": -3.0127462340672073,
+          "pair_iid_exact_p": 5.2573169769006436e-09
+        },
+        "greedy": {
+          "n": 1726,
+          "both": 1087,
+          "win": 21,
+          "loss": 25,
+          "neither": 593,
+          "delta_pp": -0.23174971031286212,
+          "pair_iid_exact_p": 0.6587380770236564
+        },
+        "degree": {
+          "n": 1726,
+          "both": 1013,
+          "win": 19,
+          "loss": 99,
+          "neither": 595,
+          "delta_pp": -4.634994206257242,
+          "pair_iid_exact_p": 3.055970137442688e-14
+        },
+        "rarity": {
+          "n": 1726,
+          "both": 991,
+          "win": 23,
+          "loss": 121,
+          "neither": 591,
+          "delta_pp": -5.677867902665121,
+          "pair_iid_exact_p": 2.923580700821239e-17
+        },
+        "balance_seed": {
+          "n": 1726,
+          "both": 1096,
+          "win": 18,
+          "loss": 16,
+          "neither": 596,
+          "delta_pp": 0.11587485515643106,
+          "pair_iid_exact_p": 0.8641662404406816
+        },
+        "balance_fit": {
+          "n": 1726,
+          "both": 1105,
+          "win": 6,
+          "loss": 7,
+          "neither": 608,
+          "delta_pp": -0.05793742757821553,
+          "pair_iid_exact_p": 1.0
+        },
+        "balance_four": {
+          "n": 1726,
+          "both": 1091,
+          "win": 19,
+          "loss": 21,
+          "neither": 595,
+          "delta_pp": -0.11587485515643106,
+          "pair_iid_exact_p": 0.8746293123804207
+        },
+        "balance_random": {
+          "n": 1726,
+          "both": 1104,
+          "win": 10,
+          "loss": 8,
+          "neither": 604,
+          "delta_pp": 0.11587485515643106,
+          "pair_iid_exact_p": 0.8145294189453125
+        },
+        "random": {
+          "n": 1726,
+          "both": 886,
+          "win": 20,
+          "loss": 226,
+          "neither": 594,
+          "delta_pp": -11.935110081112398,
+          "pair_iid_exact_p": 2.373585218343122e-45
+        },
+        "shift_origin_10": {
+          "n": 1726,
+          "both": 1095,
+          "win": 4,
+          "loss": 17,
+          "neither": 610,
+          "delta_pp": -0.7531865585168018,
+          "pair_iid_exact_p": 0.007197380065917969
+        },
+        "any": {
+          "n": 1726,
+          "both": 1112,
+          "win": 103,
+          "loss": 0,
+          "neither": 511,
+          "delta_pp": 5.967555040556199,
+          "pair_iid_exact_p": 1.9721522630525295e-31
+        }
+      }
+    },
+    "scenes": {
+      "kitchen": {
+        "n": 524,
+        "success": {
+          "logdet": 396,
+          "soft": 397,
+          "discounted": 368,
+          "spectral": 381,
+          "greedy": 393,
+          "degree": 377,
+          "rarity": 366,
+          "balance_seed": 396,
+          "balance_fit": 396,
+          "balance_four": 396,
+          "balance_random": 397,
+          "random": 342,
+          "shift_origin_10": 395,
+          "any": 427
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 524,
+            "both": 390,
+            "win": 7,
+            "loss": 6,
+            "neither": 121,
+            "delta_pp": 0.19083969465648856,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 524,
+            "both": 367,
+            "win": 1,
+            "loss": 29,
+            "neither": 127,
+            "delta_pp": -5.343511450381679,
+            "pair_iid_exact_p": 5.774199962615967e-08
+          },
+          "spectral": {
+            "n": 524,
+            "both": 376,
+            "win": 5,
+            "loss": 20,
+            "neither": 123,
+            "delta_pp": -2.8625954198473282,
+            "pair_iid_exact_p": 0.004077315330505371
+          },
+          "greedy": {
+            "n": 524,
+            "both": 388,
+            "win": 5,
+            "loss": 8,
+            "neither": 123,
+            "delta_pp": -0.5725190839694656,
+            "pair_iid_exact_p": 0.5810546875
+          },
+          "degree": {
+            "n": 524,
+            "both": 371,
+            "win": 6,
+            "loss": 25,
+            "neither": 122,
+            "delta_pp": -3.6259541984732824,
+            "pair_iid_exact_p": 0.0008779102936387062
+          },
+          "rarity": {
+            "n": 524,
+            "both": 359,
+            "win": 7,
+            "loss": 37,
+            "neither": 121,
+            "delta_pp": -5.7251908396946565,
+            "pair_iid_exact_p": 5.299581744111492e-06
+          },
+          "balance_seed": {
+            "n": 524,
+            "both": 393,
+            "win": 3,
+            "loss": 3,
+            "neither": 125,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_fit": {
+            "n": 524,
+            "both": 395,
+            "win": 1,
+            "loss": 1,
+            "neither": 127,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 524,
+            "both": 392,
+            "win": 4,
+            "loss": 4,
+            "neither": 124,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 524,
+            "both": 395,
+            "win": 2,
+            "loss": 1,
+            "neither": 126,
+            "delta_pp": 0.19083969465648856,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 524,
+            "both": 333,
+            "win": 9,
+            "loss": 63,
+            "neither": 119,
+            "delta_pp": -10.305343511450381,
+            "pair_iid_exact_p": 4.181227909275131e-11
+          },
+          "shift_origin_10": {
+            "n": 524,
+            "both": 392,
+            "win": 3,
+            "loss": 4,
+            "neither": 125,
+            "delta_pp": -0.19083969465648856,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 524,
+            "both": 396,
+            "win": 31,
+            "loss": 0,
+            "neither": 97,
+            "delta_pp": 5.916030534351145,
+            "pair_iid_exact_p": 9.313225746154785e-10
+          }
+        }
+      },
+      "home1": {
+        "n": 283,
+        "success": {
+          "logdet": 164,
+          "soft": 167,
+          "discounted": 159,
+          "spectral": 156,
+          "greedy": 167,
+          "degree": 159,
+          "rarity": 151,
+          "balance_seed": 164,
+          "balance_fit": 163,
+          "balance_four": 163,
+          "balance_random": 164,
+          "random": 134,
+          "shift_origin_10": 163,
+          "any": 188
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 283,
+            "both": 162,
+            "win": 5,
+            "loss": 2,
+            "neither": 114,
+            "delta_pp": 1.0600706713780919,
+            "pair_iid_exact_p": 0.453125
+          },
+          "discounted": {
+            "n": 283,
+            "both": 159,
+            "win": 0,
+            "loss": 5,
+            "neither": 119,
+            "delta_pp": -1.7667844522968197,
+            "pair_iid_exact_p": 0.0625
+          },
+          "spectral": {
+            "n": 283,
+            "both": 155,
+            "win": 1,
+            "loss": 9,
+            "neither": 118,
+            "delta_pp": -2.8268551236749118,
+            "pair_iid_exact_p": 0.021484375
+          },
+          "greedy": {
+            "n": 283,
+            "both": 163,
+            "win": 4,
+            "loss": 1,
+            "neither": 115,
+            "delta_pp": 1.0600706713780919,
+            "pair_iid_exact_p": 0.375
+          },
+          "degree": {
+            "n": 283,
+            "both": 156,
+            "win": 3,
+            "loss": 8,
+            "neither": 116,
+            "delta_pp": -1.7667844522968197,
+            "pair_iid_exact_p": 0.2265625
+          },
+          "rarity": {
+            "n": 283,
+            "both": 148,
+            "win": 3,
+            "loss": 16,
+            "neither": 116,
+            "delta_pp": -4.593639575971731,
+            "pair_iid_exact_p": 0.004425048828125
+          },
+          "balance_seed": {
+            "n": 283,
+            "both": 163,
+            "win": 1,
+            "loss": 1,
+            "neither": 118,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_fit": {
+            "n": 283,
+            "both": 163,
+            "win": 0,
+            "loss": 1,
+            "neither": 119,
+            "delta_pp": -0.35335689045936397,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 283,
+            "both": 162,
+            "win": 1,
+            "loss": 2,
+            "neither": 118,
+            "delta_pp": -0.35335689045936397,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 283,
+            "both": 164,
+            "win": 0,
+            "loss": 0,
+            "neither": 119,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 283,
+            "both": 131,
+            "win": 3,
+            "loss": 33,
+            "neither": 116,
+            "delta_pp": -10.60070671378092,
+            "pair_iid_exact_p": 2.2721360437572002e-07
+          },
+          "shift_origin_10": {
+            "n": 283,
+            "both": 163,
+            "win": 0,
+            "loss": 1,
+            "neither": 119,
+            "delta_pp": -0.35335689045936397,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 283,
+            "both": 164,
+            "win": 24,
+            "loss": 0,
+            "neither": 95,
+            "delta_pp": 8.480565371024735,
+            "pair_iid_exact_p": 1.1920928955078125e-07
+          }
+        }
+      },
+      "home2": {
+        "n": 222,
+        "success": {
+          "logdet": 152,
+          "soft": 156,
+          "discounted": 148,
+          "spectral": 147,
+          "greedy": 147,
+          "degree": 142,
+          "rarity": 141,
+          "balance_seed": 149,
+          "balance_fit": 153,
+          "balance_four": 149,
+          "balance_random": 151,
+          "random": 124,
+          "shift_origin_10": 149,
+          "any": 163
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 222,
+            "both": 151,
+            "win": 5,
+            "loss": 1,
+            "neither": 65,
+            "delta_pp": 1.8018018018018018,
+            "pair_iid_exact_p": 0.21875
+          },
+          "discounted": {
+            "n": 222,
+            "both": 148,
+            "win": 0,
+            "loss": 4,
+            "neither": 70,
+            "delta_pp": -1.8018018018018018,
+            "pair_iid_exact_p": 0.125
+          },
+          "spectral": {
+            "n": 222,
+            "both": 144,
+            "win": 3,
+            "loss": 8,
+            "neither": 67,
+            "delta_pp": -2.2522522522522523,
+            "pair_iid_exact_p": 0.2265625
+          },
+          "greedy": {
+            "n": 222,
+            "both": 147,
+            "win": 0,
+            "loss": 5,
+            "neither": 70,
+            "delta_pp": -2.2522522522522523,
+            "pair_iid_exact_p": 0.0625
+          },
+          "degree": {
+            "n": 222,
+            "both": 139,
+            "win": 3,
+            "loss": 13,
+            "neither": 67,
+            "delta_pp": -4.504504504504505,
+            "pair_iid_exact_p": 0.021270751953125
+          },
+          "rarity": {
+            "n": 222,
+            "both": 141,
+            "win": 0,
+            "loss": 11,
+            "neither": 70,
+            "delta_pp": -4.954954954954955,
+            "pair_iid_exact_p": 0.0009765625
+          },
+          "balance_seed": {
+            "n": 222,
+            "both": 149,
+            "win": 0,
+            "loss": 3,
+            "neither": 70,
+            "delta_pp": -1.3513513513513513,
+            "pair_iid_exact_p": 0.25
+          },
+          "balance_fit": {
+            "n": 222,
+            "both": 151,
+            "win": 2,
+            "loss": 1,
+            "neither": 68,
+            "delta_pp": 0.45045045045045046,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 222,
+            "both": 147,
+            "win": 2,
+            "loss": 5,
+            "neither": 68,
+            "delta_pp": -1.3513513513513513,
+            "pair_iid_exact_p": 0.453125
+          },
+          "balance_random": {
+            "n": 222,
+            "both": 150,
+            "win": 1,
+            "loss": 2,
+            "neither": 69,
+            "delta_pp": -0.45045045045045046,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 222,
+            "both": 122,
+            "win": 2,
+            "loss": 30,
+            "neither": 68,
+            "delta_pp": -12.612612612612613,
+            "pair_iid_exact_p": 2.4633482098579407e-07
+          },
+          "shift_origin_10": {
+            "n": 222,
+            "both": 149,
+            "win": 0,
+            "loss": 3,
+            "neither": 70,
+            "delta_pp": -1.3513513513513513,
+            "pair_iid_exact_p": 0.25
+          },
+          "any": {
+            "n": 222,
+            "both": 152,
+            "win": 11,
+            "loss": 0,
+            "neither": 59,
+            "delta_pp": 4.954954954954955,
+            "pair_iid_exact_p": 0.0009765625
+          }
+        }
+      },
+      "hotel1": {
+        "n": 210,
+        "success": {
+          "logdet": 155,
+          "soft": 155,
+          "discounted": 145,
+          "spectral": 145,
+          "greedy": 153,
+          "degree": 144,
+          "rarity": 122,
+          "balance_seed": 150,
+          "balance_fit": 155,
+          "balance_four": 151,
+          "balance_random": 155,
+          "random": 122,
+          "shift_origin_10": 153,
+          "any": 160
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 210,
+            "both": 154,
+            "win": 1,
+            "loss": 1,
+            "neither": 54,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 210,
+            "both": 143,
+            "win": 2,
+            "loss": 12,
+            "neither": 53,
+            "delta_pp": -4.761904761904762,
+            "pair_iid_exact_p": 0.012939453125
+          },
+          "spectral": {
+            "n": 210,
+            "both": 144,
+            "win": 1,
+            "loss": 11,
+            "neither": 54,
+            "delta_pp": -4.761904761904762,
+            "pair_iid_exact_p": 0.00634765625
+          },
+          "greedy": {
+            "n": 210,
+            "both": 152,
+            "win": 1,
+            "loss": 3,
+            "neither": 54,
+            "delta_pp": -0.9523809523809523,
+            "pair_iid_exact_p": 0.625
+          },
+          "degree": {
+            "n": 210,
+            "both": 144,
+            "win": 0,
+            "loss": 11,
+            "neither": 55,
+            "delta_pp": -5.238095238095238,
+            "pair_iid_exact_p": 0.0009765625
+          },
+          "rarity": {
+            "n": 210,
+            "both": 121,
+            "win": 1,
+            "loss": 34,
+            "neither": 54,
+            "delta_pp": -15.714285714285714,
+            "pair_iid_exact_p": 2.0954757928848267e-09
+          },
+          "balance_seed": {
+            "n": 210,
+            "both": 149,
+            "win": 1,
+            "loss": 6,
+            "neither": 54,
+            "delta_pp": -2.380952380952381,
+            "pair_iid_exact_p": 0.125
+          },
+          "balance_fit": {
+            "n": 210,
+            "both": 154,
+            "win": 1,
+            "loss": 1,
+            "neither": 54,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 210,
+            "both": 150,
+            "win": 1,
+            "loss": 5,
+            "neither": 54,
+            "delta_pp": -1.9047619047619047,
+            "pair_iid_exact_p": 0.21875
+          },
+          "balance_random": {
+            "n": 210,
+            "both": 154,
+            "win": 1,
+            "loss": 1,
+            "neither": 54,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 210,
+            "both": 122,
+            "win": 0,
+            "loss": 33,
+            "neither": 55,
+            "delta_pp": -15.714285714285714,
+            "pair_iid_exact_p": 2.3283064365386963e-10
+          },
+          "shift_origin_10": {
+            "n": 210,
+            "both": 152,
+            "win": 1,
+            "loss": 3,
+            "neither": 54,
+            "delta_pp": -0.9523809523809523,
+            "pair_iid_exact_p": 0.625
+          },
+          "any": {
+            "n": 210,
+            "both": 155,
+            "win": 5,
+            "loss": 0,
+            "neither": 50,
+            "delta_pp": 2.380952380952381,
+            "pair_iid_exact_p": 0.0625
+          }
+        }
+      },
+      "hotel2": {
+        "n": 138,
+        "success": {
+          "logdet": 78,
+          "soft": 77,
+          "discounted": 73,
+          "spectral": 73,
+          "greedy": 76,
+          "degree": 69,
+          "rarity": 69,
+          "balance_seed": 80,
+          "balance_fit": 76,
+          "balance_four": 77,
+          "balance_random": 79,
+          "random": 54,
+          "shift_origin_10": 77,
+          "any": 81
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 138,
+            "both": 77,
+            "win": 0,
+            "loss": 1,
+            "neither": 60,
+            "delta_pp": -0.7246376811594203,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 138,
+            "both": 72,
+            "win": 1,
+            "loss": 6,
+            "neither": 59,
+            "delta_pp": -3.6231884057971016,
+            "pair_iid_exact_p": 0.125
+          },
+          "spectral": {
+            "n": 138,
+            "both": 72,
+            "win": 1,
+            "loss": 6,
+            "neither": 59,
+            "delta_pp": -3.6231884057971016,
+            "pair_iid_exact_p": 0.125
+          },
+          "greedy": {
+            "n": 138,
+            "both": 74,
+            "win": 2,
+            "loss": 4,
+            "neither": 58,
+            "delta_pp": -1.4492753623188406,
+            "pair_iid_exact_p": 0.6875
+          },
+          "degree": {
+            "n": 138,
+            "both": 68,
+            "win": 1,
+            "loss": 10,
+            "neither": 59,
+            "delta_pp": -6.521739130434782,
+            "pair_iid_exact_p": 0.01171875
+          },
+          "rarity": {
+            "n": 138,
+            "both": 68,
+            "win": 1,
+            "loss": 10,
+            "neither": 59,
+            "delta_pp": -6.521739130434782,
+            "pair_iid_exact_p": 0.01171875
+          },
+          "balance_seed": {
+            "n": 138,
+            "both": 78,
+            "win": 2,
+            "loss": 0,
+            "neither": 58,
+            "delta_pp": 1.4492753623188406,
+            "pair_iid_exact_p": 0.5
+          },
+          "balance_fit": {
+            "n": 138,
+            "both": 76,
+            "win": 0,
+            "loss": 2,
+            "neither": 60,
+            "delta_pp": -1.4492753623188406,
+            "pair_iid_exact_p": 0.5
+          },
+          "balance_four": {
+            "n": 138,
+            "both": 76,
+            "win": 1,
+            "loss": 2,
+            "neither": 59,
+            "delta_pp": -0.7246376811594203,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 138,
+            "both": 78,
+            "win": 1,
+            "loss": 0,
+            "neither": 59,
+            "delta_pp": 0.7246376811594203,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 138,
+            "both": 54,
+            "win": 0,
+            "loss": 24,
+            "neither": 60,
+            "delta_pp": -17.391304347826086,
+            "pair_iid_exact_p": 1.1920928955078125e-07
+          },
+          "shift_origin_10": {
+            "n": 138,
+            "both": 77,
+            "win": 0,
+            "loss": 1,
+            "neither": 60,
+            "delta_pp": -0.7246376811594203,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 138,
+            "both": 78,
+            "win": 3,
+            "loss": 0,
+            "neither": 57,
+            "delta_pp": 2.1739130434782608,
+            "pair_iid_exact_p": 0.25
+          }
+        }
+      },
+      "hotel3": {
+        "n": 42,
+        "success": {
+          "logdet": 29,
+          "soft": 30,
+          "discounted": 28,
+          "spectral": 29,
+          "greedy": 29,
+          "degree": 28,
+          "rarity": 28,
+          "balance_seed": 30,
+          "balance_fit": 31,
+          "balance_four": 30,
+          "balance_random": 30,
+          "random": 25,
+          "shift_origin_10": 29,
+          "any": 31
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 42,
+            "both": 29,
+            "win": 1,
+            "loss": 0,
+            "neither": 12,
+            "delta_pp": 2.380952380952381,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 42,
+            "both": 28,
+            "win": 0,
+            "loss": 1,
+            "neither": 13,
+            "delta_pp": -2.380952380952381,
+            "pair_iid_exact_p": 1.0
+          },
+          "spectral": {
+            "n": 42,
+            "both": 27,
+            "win": 2,
+            "loss": 2,
+            "neither": 11,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "greedy": {
+            "n": 42,
+            "both": 28,
+            "win": 1,
+            "loss": 1,
+            "neither": 12,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "degree": {
+            "n": 42,
+            "both": 26,
+            "win": 2,
+            "loss": 3,
+            "neither": 11,
+            "delta_pp": -2.380952380952381,
+            "pair_iid_exact_p": 1.0
+          },
+          "rarity": {
+            "n": 42,
+            "both": 28,
+            "win": 0,
+            "loss": 1,
+            "neither": 13,
+            "delta_pp": -2.380952380952381,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_seed": {
+            "n": 42,
+            "both": 29,
+            "win": 1,
+            "loss": 0,
+            "neither": 12,
+            "delta_pp": 2.380952380952381,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_fit": {
+            "n": 42,
+            "both": 29,
+            "win": 2,
+            "loss": 0,
+            "neither": 11,
+            "delta_pp": 4.761904761904762,
+            "pair_iid_exact_p": 0.5
+          },
+          "balance_four": {
+            "n": 42,
+            "both": 29,
+            "win": 1,
+            "loss": 0,
+            "neither": 12,
+            "delta_pp": 2.380952380952381,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_random": {
+            "n": 42,
+            "both": 29,
+            "win": 1,
+            "loss": 0,
+            "neither": 12,
+            "delta_pp": 2.380952380952381,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 42,
+            "both": 24,
+            "win": 1,
+            "loss": 5,
+            "neither": 12,
+            "delta_pp": -9.523809523809524,
+            "pair_iid_exact_p": 0.21875
+          },
+          "shift_origin_10": {
+            "n": 42,
+            "both": 29,
+            "win": 0,
+            "loss": 0,
+            "neither": 13,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 42,
+            "both": 29,
+            "win": 2,
+            "loss": 0,
+            "neither": 11,
+            "delta_pp": 4.761904761904762,
+            "pair_iid_exact_p": 0.5
+          }
+        }
+      },
+      "study": {
+        "n": 237,
+        "success": {
+          "logdet": 106,
+          "soft": 106,
+          "discounted": 105,
+          "spectral": 97,
+          "greedy": 110,
+          "degree": 81,
+          "rarity": 104,
+          "balance_seed": 111,
+          "balance_fit": 105,
+          "balance_four": 110,
+          "balance_random": 106,
+          "random": 79,
+          "shift_origin_10": 101,
+          "any": 124
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 237,
+            "both": 104,
+            "win": 2,
+            "loss": 2,
+            "neither": 129,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 237,
+            "both": 103,
+            "win": 2,
+            "loss": 3,
+            "neither": 129,
+            "delta_pp": -0.4219409282700422,
+            "pair_iid_exact_p": 1.0
+          },
+          "spectral": {
+            "n": 237,
+            "both": 96,
+            "win": 1,
+            "loss": 10,
+            "neither": 130,
+            "delta_pp": -3.7974683544303796,
+            "pair_iid_exact_p": 0.01171875
+          },
+          "greedy": {
+            "n": 237,
+            "both": 103,
+            "win": 7,
+            "loss": 3,
+            "neither": 124,
+            "delta_pp": 1.6877637130801688,
+            "pair_iid_exact_p": 0.34375
+          },
+          "degree": {
+            "n": 237,
+            "both": 79,
+            "win": 2,
+            "loss": 27,
+            "neither": 129,
+            "delta_pp": -10.548523206751055,
+            "pair_iid_exact_p": 1.6242265701293945e-06
+          },
+          "rarity": {
+            "n": 237,
+            "both": 96,
+            "win": 8,
+            "loss": 10,
+            "neither": 123,
+            "delta_pp": -0.8438818565400844,
+            "pair_iid_exact_p": 0.8145294189453125
+          },
+          "balance_seed": {
+            "n": 237,
+            "both": 103,
+            "win": 8,
+            "loss": 3,
+            "neither": 123,
+            "delta_pp": 2.109704641350211,
+            "pair_iid_exact_p": 0.2265625
+          },
+          "balance_fit": {
+            "n": 237,
+            "both": 105,
+            "win": 0,
+            "loss": 1,
+            "neither": 131,
+            "delta_pp": -0.4219409282700422,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 237,
+            "both": 103,
+            "win": 7,
+            "loss": 3,
+            "neither": 124,
+            "delta_pp": 1.6877637130801688,
+            "pair_iid_exact_p": 0.34375
+          },
+          "balance_random": {
+            "n": 237,
+            "both": 102,
+            "win": 4,
+            "loss": 4,
+            "neither": 127,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 237,
+            "both": 77,
+            "win": 2,
+            "loss": 29,
+            "neither": 129,
+            "delta_pp": -11.39240506329114,
+            "pair_iid_exact_p": 4.628673195838928e-07
+          },
+          "shift_origin_10": {
+            "n": 237,
+            "both": 101,
+            "win": 0,
+            "loss": 5,
+            "neither": 131,
+            "delta_pp": -2.109704641350211,
+            "pair_iid_exact_p": 0.0625
+          },
+          "any": {
+            "n": 237,
+            "both": 106,
+            "win": 18,
+            "loss": 0,
+            "neither": 113,
+            "delta_pp": 7.594936708860759,
+            "pair_iid_exact_p": 7.62939453125e-06
+          }
+        }
+      },
+      "lab": {
+        "n": 70,
+        "success": {
+          "logdet": 32,
+          "soft": 33,
+          "discounted": 31,
+          "spectral": 32,
+          "greedy": 33,
+          "degree": 32,
+          "rarity": 33,
+          "balance_seed": 34,
+          "balance_fit": 32,
+          "balance_four": 34,
+          "balance_random": 32,
+          "random": 26,
+          "shift_origin_10": 32,
+          "any": 41
+        },
+        "vs_logdet": {
+          "soft": {
+            "n": 70,
+            "both": 32,
+            "win": 1,
+            "loss": 0,
+            "neither": 37,
+            "delta_pp": 1.4285714285714286,
+            "pair_iid_exact_p": 1.0
+          },
+          "discounted": {
+            "n": 70,
+            "both": 31,
+            "win": 0,
+            "loss": 1,
+            "neither": 38,
+            "delta_pp": -1.4285714285714286,
+            "pair_iid_exact_p": 1.0
+          },
+          "spectral": {
+            "n": 70,
+            "both": 31,
+            "win": 1,
+            "loss": 1,
+            "neither": 37,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "greedy": {
+            "n": 70,
+            "both": 32,
+            "win": 1,
+            "loss": 0,
+            "neither": 37,
+            "delta_pp": 1.4285714285714286,
+            "pair_iid_exact_p": 1.0
+          },
+          "degree": {
+            "n": 70,
+            "both": 30,
+            "win": 2,
+            "loss": 2,
+            "neither": 36,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "rarity": {
+            "n": 70,
+            "both": 30,
+            "win": 3,
+            "loss": 2,
+            "neither": 35,
+            "delta_pp": 1.4285714285714286,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_seed": {
+            "n": 70,
+            "both": 32,
+            "win": 2,
+            "loss": 0,
+            "neither": 36,
+            "delta_pp": 2.857142857142857,
+            "pair_iid_exact_p": 0.5
+          },
+          "balance_fit": {
+            "n": 70,
+            "both": 32,
+            "win": 0,
+            "loss": 0,
+            "neither": 38,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "balance_four": {
+            "n": 70,
+            "both": 32,
+            "win": 2,
+            "loss": 0,
+            "neither": 36,
+            "delta_pp": 2.857142857142857,
+            "pair_iid_exact_p": 0.5
+          },
+          "balance_random": {
+            "n": 70,
+            "both": 32,
+            "win": 0,
+            "loss": 0,
+            "neither": 38,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "random": {
+            "n": 70,
+            "both": 23,
+            "win": 3,
+            "loss": 9,
+            "neither": 35,
+            "delta_pp": -8.571428571428571,
+            "pair_iid_exact_p": 0.14599609375
+          },
+          "shift_origin_10": {
+            "n": 70,
+            "both": 32,
+            "win": 0,
+            "loss": 0,
+            "neither": 38,
+            "delta_pp": 0.0,
+            "pair_iid_exact_p": 1.0
+          },
+          "any": {
+            "n": 70,
+            "both": 32,
+            "win": 9,
+            "loss": 0,
+            "neither": 29,
+            "delta_pp": 12.857142857142858,
+            "pair_iid_exact_p": 0.00390625
+          }
+        }
+      }
+    },
+    "macro": {
+      "logdet": 0.6147630296078268,
+      "soft": 0.6224350274780778,
+      "discounted": 0.5878522100953567,
+      "spectral": 0.5896076992104433,
+      "greedy": 0.613450502310462,
+      "degree": 0.5715298382184417,
+      "rarity": 0.5656304383274982,
+      "balance_seed": 0.6210939939946525,
+      "balance_fit": 0.6184977571469605,
+      "balance_four": 0.6180027185121311,
+      "balance_random": 0.6183205037407241,
+      "random": 0.4946231595347206,
+      "shift_origin_10": 0.6076601905936296,
+      "any": 0.6761635303736642
+    }
+  }
+}

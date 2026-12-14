@@ -1,0 +1,106 @@
+{
+  "ScenarioA_Periodic_Colonnade_FoV_Trap": {
+    "2": {
+      "RANSAC": 5.0,
+      "SC2-PCR": 20.0,
+      "SC2-PCR++ (Global TCD)": 10.0,
+      "MAC-Clique": 10.0,
+      "MHopReg-Rank": 20.0,
+      "Ours (Origin-Free, Top-1)": 95.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 100.0,
+      "Oracle@20 (Top-1 Submod)": 95.0
+    },
+    "4": {
+      "RANSAC": 25.0,
+      "SC2-PCR": 35.0,
+      "SC2-PCR++ (Global TCD)": 0.0,
+      "MAC-Clique": 30.0,
+      "MHopReg-Rank": 40.0,
+      "Ours (Origin-Free, Top-1)": 100.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 100.0,
+      "Oracle@20 (Top-1 Submod)": 100.0
+    },
+    "6": {
+      "RANSAC": 25.0,
+      "SC2-PCR": 40.0,
+      "SC2-PCR++ (Global TCD)": 0.0,
+      "MAC-Clique": 35.0,
+      "MHopReg-Rank": 50.0,
+      "Ours (Origin-Free, Top-1)": 100.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 100.0,
+      "Oracle@20 (Top-1 Submod)": 100.0
+    },
+    "8": {
+      "RANSAC": 10.0,
+      "SC2-PCR": 30.0,
+      "SC2-PCR++ (Global TCD)": 0.0,
+      "MAC-Clique": 35.0,
+      "MHopReg-Rank": 40.0,
+      "Ours (Origin-Free, Top-1)": 100.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 100.0,
+      "Oracle@20 (Top-1 Submod)": 100.0
+    },
+    "12": {
+      "RANSAC": 5.0,
+      "SC2-PCR": 45.0,
+      "SC2-PCR++ (Global TCD)": 0.0,
+      "MAC-Clique": 40.0,
+      "MHopReg-Rank": 55.0,
+      "Ours (Origin-Free, Top-1)": 100.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 100.0,
+      "Oracle@20 (Top-1 Submod)": 100.0
+    }
+  },
+  "ScenarioB_Macro_3D_Tower_Clones": {
+    "2": {
+      "RANSAC": 25.0,
+      "SC2-PCR": 75.0,
+      "SC2-PCR++ (Global TCD)": 100.0,
+      "MAC-Clique": 60.0,
+      "MHopReg-Rank": 70.0,
+      "Ours (Origin-Free, Top-1)": 100.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 100.0,
+      "Oracle@20 (Top-1 Submod)": 100.0
+    },
+    "4": {
+      "RANSAC": 20.0,
+      "SC2-PCR": 75.0,
+      "SC2-PCR++ (Global TCD)": 100.0,
+      "MAC-Clique": 75.0,
+      "MHopReg-Rank": 75.0,
+      "Ours (Origin-Free, Top-1)": 100.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 100.0,
+      "Oracle@20 (Top-1 Submod)": 100.0
+    },
+    "6": {
+      "RANSAC": 10.0,
+      "SC2-PCR": 60.0,
+      "SC2-PCR++ (Global TCD)": 80.0,
+      "MAC-Clique": 50.0,
+      "MHopReg-Rank": 60.0,
+      "Ours (Origin-Free, Top-1)": 85.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 85.0,
+      "Oracle@20 (Top-1 Submod)": 100.0
+    },
+    "8": {
+      "RANSAC": 5.0,
+      "SC2-PCR": 55.0,
+      "SC2-PCR++ (Global TCD)": 70.0,
+      "MAC-Clique": 60.0,
+      "MHopReg-Rank": 60.0,
+      "Ours (Origin-Free, Top-1)": 95.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 95.0,
+      "Oracle@20 (Top-1 Submod)": 95.0
+    },
+    "12": {
+      "RANSAC": 5.0,
+      "SC2-PCR": 60.0,
+      "SC2-PCR++ (Global TCD)": 75.0,
+      "MAC-Clique": 60.0,
+      "MHopReg-Rank": 70.0,
+      "Ours (Origin-Free, Top-1)": 85.0,
+      "Ours+Stage0 (Origin-Free, Top-k)": 85.0,
+      "Oracle@20 (Top-1 Submod)": 95.0
+    }
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "tables": {
+    "RANSAC-50K": {
+      "total": 150,
+      "scene_macro_pct": 20.57843764104107,
+      "median_re_te_all": [
+        63.631009164874236,
+        1.5573103878396402
+      ],
+      "at_5deg_10cm": 98,
+      "at_5deg_25cm": 126,
+      "at_15deg_30cm_inclusive": 150,
+      "table": {
+        "gazebo_summer": 29.89,
+        "gazebo_winter": 19.03,
+        "wood_autmn": 17.39,
+        "wood_summer": 16.0,
+        "Forest_240": 16.67,
+        "HighAlias_Top25": 8.43,
+        "Overall_713": 21.04,
+        "Mean_ms": 4.0
+      }
+    },
+    "SC2-PCR": {
+      "total": 413,
+      "scene_macro_pct": 63.7902474800662,
+      "median_re_te_all": [
+        1.1464935967595484,
+        0.05340293408526233
+      ],
+      "at_5deg_10cm": 391,
+      "at_5deg_25cm": 409,
+      "at_15deg_30cm_inclusive": 413,
+      "table": {
+        "gazebo_summer": 97.28,
+        "gazebo_winter": 26.64,
+        "wood_autmn": 70.43,
+        "wood_summer": 60.8,
+        "Forest_240": 65.42,
+        "HighAlias_Top25": 27.53,
+        "Overall_713": 57.92,
+        "Mean_ms": 1.8
+      }
+    },
+    "SC2-PCR++ (Global TCD)": {
+      "total": 596,
+      "scene_macro_pct": 86.26272754626147,
+      "median_re_te_all": [
+        0.38430218126315785,
+        0.018427658512088364
+      ],
+      "at_5deg_10cm": 593,
+      "at_5deg_25cm": 595,
+      "at_15deg_30cm_inclusive": 596,
+      "table": {
+        "gazebo_summer": 98.91,
+        "gazebo_winter": 70.24,
+        "wood_autmn": 88.7,
+        "wood_summer": 87.2,
+        "Forest_240": 87.92,
+        "HighAlias_Top25": 73.03,
+        "Overall_713": 83.59,
+        "Mean_ms": 71.2
+      }
+    },
+    "MAC-Clique": {
+      "total": 399,
+      "scene_macro_pct": 62.10273807732811,
+      "median_re_te_all": [
+        1.426031143594897,
+        0.0690342855766833
+      ],
+      "at_5deg_10cm": 377,
+      "at_5deg_25cm": 395,
+      "at_15deg_30cm_inclusive": 399,
+      "table": {
+        "gazebo_summer": 93.48,
+        "gazebo_winter": 24.57,
+        "wood_autmn": 69.57,
+        "wood_summer": 60.8,
+        "Forest_240": 65.0,
+        "HighAlias_Top25": 25.28,
+        "Overall_713": 55.96,
+        "Mean_ms": 138.4
+      }
+    },
+    "MHopReg-Rank": {
+      "total": 622,
+      "scene_macro_pct": 89.2943696404393,
+      "median_re_te_all": [
+        0.7595278903137418,
+        0.03379819536193029
+      ],
+      "at_5deg_10cm": 576,
+      "at_5deg_25cm": 617,
+      "at_15deg_30cm_inclusive": 622,
+      "table": {
+        "gazebo_summer": 99.46,
+        "gazebo_winter": 76.82,
+        "wood_autmn": 91.3,
+        "wood_summer": 89.6,
+        "Forest_240": 90.42,
+        "HighAlias_Top25": 80.34,
+        "Overall_713": 87.24,
+        "Mean_ms": 69.0
+      }
+    },
+    "Stage-1 Only (Submod+TCD)": {
+      "total": 631,
+      "scene_macro_pct": 90.18641116293065,
+      "median_re_te_all": [
+        0.37451589021329007,
+        0.018167998662370292
+      ],
+      "at_5deg_10cm": 626,
+      "at_5deg_25cm": 631,
+      "at_15deg_30cm_inclusive": 631,
+      "table": {
+        "gazebo_summer": 99.46,
+        "gazebo_winter": 79.58,
+        "wood_autmn": 91.3,
+        "wood_summer": 90.4,
+        "Forest_240": 90.83,
+        "HighAlias_Top25": 78.65,
+        "Overall_713": 88.5,
+        "Mean_ms": 117.0
+      }
+    },
+    "Stage-2 Only (SC2+CondorcetGP)": {
+      "total": 597,
+      "scene_macro_pct": 86.39859711147886,
+      "median_re_te_all": [
+        0.3855503999689414,
+        0.01847045226782559
+      ],
+      "at_5deg_10cm": 593,
+      "at_5deg_25cm": 595,
+      "at_15deg_30cm_inclusive": 597,
+      "table": {
+        "gazebo_summer": 99.46,
+        "gazebo_winter": 70.24,
+        "wood_autmn": 88.7,
+        "wood_summer": 87.2,
+        "Forest_240": 87.92,
+        "HighAlias_Top25": 73.6,
+        "Overall_713": 83.73,
+        "Mean_ms": 10.1
+      }
+    },
+    "Ours (Origin-Free)": {
+      "total": 631,
+      "scene_macro_pct": 90.18641116293065,
+      "median_re_te_all": [
+        0.37451589021329007,
+        0.018167998662370292
+      ],
+      "at_5deg_10cm": 626,
+      "at_5deg_25cm": 631,
+      "at_15deg_30cm_inclusive": 631,
+      "table": {
+        "gazebo_summer": 99.46,
+        "gazebo_winter": 79.58,
+        "wood_autmn": 91.3,
+        "wood_summer": 90.4,
+        "Forest_240": 90.83,
+        "HighAlias_Top25": 78.65,
+        "Overall_713": 88.5,
+        "Mean_ms": 123.0
+      }
+    },
+    "Ours-Ray (Origin-Aware)": {
+      "total": 628,
+      "scene_macro_pct": 89.68251466827141,
+      "median_re_te_all": [
+        0.37451589021329007,
+        0.018167998662370292
+      ],
+      "at_5deg_10cm": 625,
+      "at_5deg_25cm": 628,
+      "at_15deg_30cm_inclusive": 628,
+      "table": {
+        "gazebo_summer": 99.46,
+        "gazebo_winter": 79.24,
+        "wood_autmn": 90.43,
+        "wood_summer": 89.6,
+        "Forest_240": 90.0,
+        "HighAlias_Top25": 77.53,
+        "Overall_713": 88.08,
+        "Mean_ms": 126.6
+      }
+    },
+    "Ours+Stage0 (Origin-Free, Top-k)": {
+      "total": 645,
+      "scene_macro_pct": 92.45915450579209,
+      "median_re_te_all": [
+        0.3675588978912341,
+        0.01804568432702139
+      ],
+      "at_5deg_10cm": 641,
+      "at_5deg_25cm": 642,
+      "at_15deg_30cm_inclusive": 645,
+      "table": {
+        "gazebo_summer": 100.0,
+        "gazebo_winter": 81.31,
+        "wood_autmn": 96.52,
+        "wood_summer": 92.0,
+        "Forest_240": 94.17,
+        "HighAlias_Top25": 83.71,
+        "Overall_713": 90.46,
+        "Mean_ms": 138.7
+      }
+    },
+    "Oracle@20 (Top-1 Submod)": {
+      "total": 631,
+      "scene_macro_pct": 90.18641116293065,
+      "median_re_te_all": [
+        0.37451589021329007,
+        0.018167998662370292
+      ],
+      "at_5deg_10cm": null,
+      "at_5deg_25cm": null,
+      "at_15deg_30cm_inclusive": null,
+      "table": {
+        "gazebo_summer": 99.46,
+        "gazebo_winter": 79.58,
+        "wood_autmn": 91.3,
+        "wood_summer": 90.4,
+        "Forest_240": 90.83,
+        "HighAlias_Top25": 78.65,
+        "Overall_713": 88.5,
+        "Mean_ms": 123.0
+      }
+    }
+  },
+  "paired": {
+    "Ours (Origin-Free) vs Stage-1 Only (Submod+TCD)": {
+      "gazebo_summer": {
+        "n": 184,
+        "both": 183,
+        "win": 0,
+        "loss": 0,
+        "neither": 1,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "gazebo_winter": {
+        "n": 289,
+        "both": 230,
+        "win": 0,
+        "loss": 0,
+        "neither": 59,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_autmn": {
+        "n": 115,
+        "both": 105,
+        "win": 0,
+        "loss": 0,
+        "neither": 10,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_summer": {
+        "n": 125,
+        "both": 113,
+        "win": 0,
+        "loss": 0,
+        "neither": 12,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "Forest_240": {
+        "n": 240,
+        "both": 218,
+        "win": 0,
+        "loss": 0,
+        "neither": 22,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "HighAlias_Top25": {
+        "n": 178,
+        "both": 140,
+        "win": 0,
+        "loss": 0,
+        "neither": 38,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "Overall_713": {
+        "n": 713,
+        "both": 631,
+        "win": 0,
+        "loss": 0,
+        "neither": 82,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "identical_re_te": 658,
+      "omit_scene_pp": {
+        "gazebo_summer": 0.0,
+        "gazebo_winter": 0.0,
+        "wood_autmn": 0.0,
+        "wood_summer": 0.0
+      },
+      "scan_weight_sensitivity_2.5_97.5": [
+        0.0,
+        0.0
+      ]
+    },
+    "Ours (Origin-Free) vs Oracle@20 (Top-1 Submod)": {
+      "gazebo_summer": {
+        "n": 184,
+        "both": 183,
+        "win": 0,
+        "loss": 0,
+        "neither": 1,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "gazebo_winter": {
+        "n": 289,
+        "both": 230,
+        "win": 0,
+        "loss": 0,
+        "neither": 59,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_autmn": {
+        "n": 115,
+        "both": 105,
+        "win": 0,
+        "loss": 0,
+        "neither": 10,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_summer": {
+        "n": 125,
+        "both": 113,
+        "win": 0,
+        "loss": 0,
+        "neither": 12,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "Forest_240": {
+        "n": 240,
+        "both": 218,
+        "win": 0,
+        "loss": 0,
+        "neither": 22,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "HighAlias_Top25": {
+        "n": 178,
+        "both": 140,
+        "win": 0,
+        "loss": 0,
+        "neither": 38,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "Overall_713": {
+        "n": 713,
+        "both": 631,
+        "win": 0,
+        "loss": 0,
+        "neither": 82,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "identical_re_te": 644,
+      "omit_scene_pp": {
+        "gazebo_summer": 0.0,
+        "gazebo_winter": 0.0,
+        "wood_autmn": 0.0,
+        "wood_summer": 0.0
+      },
+      "scan_weight_sensitivity_2.5_97.5": [
+        0.0,
+        0.0
+      ]
+    },
+    "Ours (Origin-Free) vs MHopReg-Rank": {
+      "gazebo_summer": {
+        "n": 184,
+        "both": 182,
+        "win": 1,
+        "loss": 1,
+        "neither": 0,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "gazebo_winter": {
+        "n": 289,
+        "both": 214,
+        "win": 16,
+        "loss": 8,
+        "neither": 51,
+        "delta_pp": 2.7681660899653977,
+        "pair_iid_exact_p": 0.15158963203430176
+      },
+      "wood_autmn": {
+        "n": 115,
+        "both": 102,
+        "win": 3,
+        "loss": 3,
+        "neither": 7,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_summer": {
+        "n": 125,
+        "both": 109,
+        "win": 4,
+        "loss": 3,
+        "neither": 9,
+        "delta_pp": 0.8,
+        "pair_iid_exact_p": 1.0
+      },
+      "Forest_240": {
+        "n": 240,
+        "both": 211,
+        "win": 7,
+        "loss": 6,
+        "neither": 16,
+        "delta_pp": 0.4166666666666667,
+        "pair_iid_exact_p": 1.0
+      },
+      "HighAlias_Top25": {
+        "n": 178,
+        "both": 132,
+        "win": 8,
+        "loss": 11,
+        "neither": 27,
+        "delta_pp": -1.6853932584269662,
+        "pair_iid_exact_p": 0.6476058959960938
+      },
+      "Overall_713": {
+        "n": 713,
+        "both": 607,
+        "win": 24,
+        "loss": 15,
+        "neither": 67,
+        "delta_pp": 1.262272089761571,
+        "pair_iid_exact_p": 0.19959086691960698
+      },
+      "identical_re_te": 0,
+      "omit_scene_pp": {
+        "gazebo_summer": 1.7013232514177694,
+        "gazebo_winter": 0.2358490566037736,
+        "wood_autmn": 1.5050167224080269,
+        "wood_summer": 1.3605442176870748
+      },
+      "scan_weight_sensitivity_2.5_97.5": [
+        -1.682129173187349,
+        4.435857545040587
+      ]
+    },
+    "Stage-2 Only (SC2+CondorcetGP) vs SC2-PCR++ (Global TCD)": {
+      "gazebo_summer": {
+        "n": 184,
+        "both": 182,
+        "win": 1,
+        "loss": 0,
+        "neither": 1,
+        "delta_pp": 0.5434782608695652,
+        "pair_iid_exact_p": 1.0
+      },
+      "gazebo_winter": {
+        "n": 289,
+        "both": 203,
+        "win": 0,
+        "loss": 0,
+        "neither": 86,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_autmn": {
+        "n": 115,
+        "both": 102,
+        "win": 0,
+        "loss": 0,
+        "neither": 13,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_summer": {
+        "n": 125,
+        "both": 109,
+        "win": 0,
+        "loss": 0,
+        "neither": 16,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "Forest_240": {
+        "n": 240,
+        "both": 211,
+        "win": 0,
+        "loss": 0,
+        "neither": 29,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "HighAlias_Top25": {
+        "n": 178,
+        "both": 130,
+        "win": 1,
+        "loss": 0,
+        "neither": 47,
+        "delta_pp": 0.5617977528089888,
+        "pair_iid_exact_p": 1.0
+      },
+      "Overall_713": {
+        "n": 713,
+        "both": 596,
+        "win": 1,
+        "loss": 0,
+        "neither": 116,
+        "delta_pp": 0.1402524544179523,
+        "pair_iid_exact_p": 1.0
+      },
+      "identical_re_te": 617,
+      "omit_scene_pp": {
+        "gazebo_summer": 0.0,
+        "gazebo_winter": 0.2358490566037736,
+        "wood_autmn": 0.16722408026755853,
+        "wood_summer": 0.17006802721088435
+      },
+      "scan_weight_sensitivity_2.5_97.5": [
+        0.0009067836851229869,
+        0.7853335726321331
+      ]
+    },
+    "Ours (Origin-Free) vs Ours-Ray (Origin-Aware)": {
+      "gazebo_summer": {
+        "n": 184,
+        "both": 183,
+        "win": 0,
+        "loss": 0,
+        "neither": 1,
+        "delta_pp": 0.0,
+        "pair_iid_exact_p": 1.0
+      },
+      "gazebo_winter": {
+        "n": 289,
+        "both": 229,
+        "win": 1,
+        "loss": 0,
+        "neither": 59,
+        "delta_pp": 0.3460207612456747,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_autmn": {
+        "n": 115,
+        "both": 104,
+        "win": 1,
+        "loss": 0,
+        "neither": 10,
+        "delta_pp": 0.8695652173913043,
+        "pair_iid_exact_p": 1.0
+      },
+      "wood_summer": {
+        "n": 125,
+        "both": 112,
+        "win": 1,
+        "loss": 0,
+        "neither": 12,
+        "delta_pp": 0.8,
+        "pair_iid_exact_p": 1.0
+      },
+      "Forest_240": {
+        "n": 240,
+        "both": 216,
+        "win": 2,
+        "loss": 0,
+        "neither": 22,
+        "delta_pp": 0.8333333333333334,
+        "pair_iid_exact_p": 0.5
+      },
+      "HighAlias_Top25": {
+        "n": 178,
+        "both": 138,
+        "win": 2,
+        "loss": 0,
+        "neither": 38,
+        "delta_pp": 1.1235955056179776,
+        "pair_iid_exact_p": 0.5
+      },
+      "Overall_713": {
+        "n": 713,
+        "both": 628,
+        "win": 3,
+        "loss": 0,
+        "neither": 82,
+        "delta_pp": 0.42075736325385693,
+        "pair_iid_exact_p": 0.25
+      },
+      "identical_re_te": 636,
+      "omit_scene_pp": {
+        "gazebo_summer": 0.5671077504725899,
+        "gazebo_winter": 0.4716981132075472,
+        "wood_autmn": 0.33444816053511706,
+        "wood_summer": 0.3401360544217687
+      },
+      "scan_weight_sensitivity_2.5_97.5": [
+        0.04158945531592601,
+        1.4513215371041306
+      ]
+    },
+    "Ours+Stage0 (Origin-Free, Top-k) vs Ours (Origin-Free)": {
+      "gazebo_summer": {
+        "n": 184,
+        "both": 183,
+        "win": 1,
+        "loss": 0,
+        "neither": 0,
+        "delta_pp": 0.5434782608695652,
+        "pair_iid_exact_p": 1.0
+      },
+      "gazebo_winter": {
+        "n": 289,
+        "both": 227,
+        "win": 8,
+        "loss": 3,
+        "neither": 51,
+        "delta_pp": 1.7301038062283738,
+        "pair_iid_exact_p": 0.2265625
+      },
+      "wood_autmn": {
+        "n": 115,
+        "both": 104,
+        "win": 7,
+        "loss": 1,
+        "neither": 3,
+        "delta_pp": 5.217391304347826,
+        "pair_iid_exact_p": 0.0703125
+      },
+      "wood_summer": {
+        "n": 125,
+        "both": 111,
+        "win": 4,
+        "loss": 2,
+        "neither": 8,
+        "delta_pp": 1.6,
+        "pair_iid_exact_p": 0.6875
+      },
+      "Forest_240": {
+        "n": 240,
+        "both": 215,
+        "win": 11,
+        "loss": 3,
+        "neither": 11,
+        "delta_pp": 3.3333333333333335,
+        "pair_iid_exact_p": 0.057373046875
+      },
+      "HighAlias_Top25": {
+        "n": 178,
+        "both": 138,
+        "win": 11,
+        "loss": 2,
+        "neither": 27,
+        "delta_pp": 5.056179775280899,
+        "pair_iid_exact_p": 0.0224609375
+      },
+      "Overall_713": {
+        "n": 713,
+        "both": 625,
+        "win": 20,
+        "loss": 6,
+        "neither": 62,
+        "delta_pp": 1.9635343618513323,
+        "pair_iid_exact_p": 0.009355306625366211
+      },
+      "identical_re_te": 0,
+      "omit_scene_pp": {
+        "gazebo_summer": 2.4574669187145557,
+        "gazebo_winter": 2.1226415094339623,
+        "wood_autmn": 1.3377926421404682,
+        "wood_summer": 2.0408163265306123
+      },
+      "scan_weight_sensitivity_2.5_97.5": [
+        -0.182493527011391,
+        4.5302407532502755
+      ]
+    },
+    "Ours+Stage0 (Origin-Free, Top-k) vs MHopReg-Rank": {
+      "gazebo_summer": {
+        "n": 184,
+        "both": 183,
+        "win": 1,
+        "loss": 0,
+        "neither": 0,
+        "delta_pp": 0.5434782608695652,
+        "pair_iid_exact_p": 1.0
+      },
+      "gazebo_winter": {
+        "n": 289,
+        "both": 215,
+        "win": 20,
+        "loss": 7,
+        "neither": 47,
+        "delta_pp": 4.498269896193771,
+        "pair_iid_exact_p": 0.0191572904586792
+      },
+      "wood_autmn": {
+        "n": 115,
+        "both": 104,
+        "win": 7,
+        "loss": 1,
+        "neither": 3,
+        "delta_pp": 5.217391304347826,
+        "pair_iid_exact_p": 0.0703125
+      },
+      "wood_summer": {
+        "n": 125,
+        "both": 110,
+        "win": 5,
+        "loss": 2,
+        "neither": 8,
+        "delta_pp": 2.4,
+        "pair_iid_exact_p": 0.453125
+      },
+      "Forest_240": {
+        "n": 240,
+        "both": 214,
+        "win": 12,
+        "loss": 3,
+        "neither": 11,
+        "delta_pp": 3.75,
+        "pair_iid_exact_p": 0.03515625
+      },
+      "HighAlias_Top25": {
+        "n": 178,
+        "both": 138,
+        "win": 11,
+        "loss": 5,
+        "neither": 24,
+        "delta_pp": 3.3707865168539324,
+        "pair_iid_exact_p": 0.210113525390625
+      },
+      "Overall_713": {
+        "n": 713,
+        "both": 612,
+        "win": 33,
+        "loss": 10,
+        "neither": 58,
+        "delta_pp": 3.225806451612903,
+        "pair_iid_exact_p": 0.0006061066312668117
+      },
+      "identical_re_te": 0,
+      "omit_scene_pp": {
+        "gazebo_summer": 4.158790170132325,
+        "gazebo_winter": 2.358490566037736,
+        "wood_autmn": 2.842809364548495,
+        "wood_summer": 3.4013605442176873
+      },
+      "scan_weight_sensitivity_2.5_97.5": [
+        0.2441500860413042,
+        6.813456706045859
+      ]
+    }
+  },
+  "subsets": {
+    "high": {
+      "n": 178,
+      "scenes": {
+        "gazebo_summer": 12,
+        "gazebo_winter": 100,
+        "wood_autmn": 33,
+        "wood_summer": 33
+      },
+      "median_min_overlap": 0.364405,
+      "alias_median": 0.9028335809707642,
+      "alias_auc": 0.9954887218045113
+    },
+    "other": {
+      "n": 535,
+      "scenes": {
+        "gazebo_summer": 172,
+        "gazebo_winter": 189,
+        "wood_autmn": 82,
+        "wood_summer": 92
+      },
+      "median_min_overlap": 0.39931,
+      "alias_median": 0.5703175067901611,
+      "alias_auc": 0.9977781892242177
+    }
+  },
+  "alias_threshold": 0.8410383462905884,
+  "rho_overlap_spearman": -0.3702602565507664,
+  "flag_error_disagreement": [],
+  "score_auc": 0.9968690812106219,
+  "score_eq1": 3,
+  "score_by_scene": {
+    "gazebo_summer": 1.0,
+    "gazebo_winter": 0.9995578481945468,
+    "wood_autmn": 1.0,
+    "wood_summer": 1.0,
+    "Forest_240": 1.0,
+    "HighAlias_Top25": 0.9954887218045113,
+    "Overall_713": 0.9968690812106219
+  },
+  "time_mhop_plus_mac_ms": 207.4181826257501,
+  "no_winner_below_0": 0,
+  "input_checks": {
+    "gazebo_summer": {
+      "scans": 32,
+      "pairs": 184,
+      "max_abs_transform_delta": 4.999255870385966e-11,
+      "duplicate_index_entries": 40,
+      "scans_with_duplicates": 23,
+      "most_duplicates": 5,
+      "min_bidirectional_overlap": 0.30294
+    },
+    "gazebo_winter": {
+      "scans": 31,
+      "pairs": 289,
+      "max_abs_transform_delta": 4.9988610473228334e-11,
+      "duplicate_index_entries": 189,
+      "scans_with_duplicates": 31,
+      "most_duplicates": 12,
+      "min_bidirectional_overlap": 0.30047
+    },
+    "wood_autmn": {
+      "scans": 32,
+      "pairs": 115,
+      "max_abs_transform_delta": 4.9981456473613406e-11,
+      "duplicate_index_entries": 189,
+      "scans_with_duplicates": 32,
+      "most_duplicates": 13,
+      "min_bidirectional_overlap": 0.30056
+    },
+    "wood_summer": {
+      "scans": 37,
+      "pairs": 125,
+      "max_abs_transform_delta": 4.998700758873653e-11,
+      "duplicate_index_entries": 187,
+      "scans_with_duplicates": 37,
+      "most_duplicates": 10,
+      "min_bidirectional_overlap": 0.30026
+    }
+  },
+  "report_cells_matched_A_B_ETH": [
+    40,
+    40,
+    88
+  ]
+}
