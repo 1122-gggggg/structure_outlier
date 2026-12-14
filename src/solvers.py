@@ -44,8 +44,9 @@ def build_correspondences_entropy_topk(
     device: str = "cuda",
 ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor]:
     """
-    Stage-0 Entropy-Gated Top-k correspondences: keeps Top-1 for every source point,
-    plus up to (max_k - 1) additional clones when descriptor ratio d_0 / d_k >= ratio_gate.
+    Ratio-Gated Top-k correspondences (legacy function name): keeps Top-1 for every
+    source point, plus up to (max_k - 1) additional clones when d_0 / d_k >= ratio_gate.
+    Exact descriptor ties are retained rather than assigned a zero ratio.
     """
     if not isinstance(pts_x, torch.Tensor):
         tx = torch.from_numpy(np.asarray(pts_x, dtype=np.float32)).to(device)
@@ -65,7 +66,10 @@ def build_correspondences_entropy_topk(
     keep_mask = torch.zeros_like(top_d, dtype=torch.bool)
     keep_mask[:, 0] = True
     if k_eff > 1:
-        ratio = top_d[:, 0:1] / top_d.clamp(min=1e-6)
+        nearest = top_d[:, 0:1]
+        ratio = nearest / top_d.clamp(min=1e-6)
+        exact_tie = (nearest <= 1e-6) & (top_d <= 1e-6)
+        ratio = torch.where(exact_tie, torch.ones_like(ratio), ratio)
         keep_mask[:, 1:] = ratio[:, 1:] >= ratio_gate
 
     src_i, rank_k = torch.nonzero(keep_mask, as_tuple=True)
