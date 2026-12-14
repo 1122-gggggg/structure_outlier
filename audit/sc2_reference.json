@@ -1,0 +1,11 @@
+{
+  "repo": "ZhiChen902/SC2-PCR",
+  "revision": "19961eae0a4789442652bfd681589115dc6f0570",
+  "sha256": {
+    "SC2_PCR.py": "5461302d2e97e57bb03a44be2922dbb12f7327fa27564079172c223cbbc0caa2",
+    "utils/SE3.py": "15ab075bbd3efaf33b32a356afd753bcf8630d4bd86fd98dca0eec8da83cd290",
+    "common.py": "88618a84f182e310718d40081f35d0b98086d58bf52c719639718525758fe29b",
+    "LICENSE": "ae806a297d4cf9f8bd04003aa00d78bf9903a7cb22df9f5e55835801206632c5",
+    "config_json/config_3DMatch.json": "44d40b018fbad204363a1ea5bc621ccab79d82a6e94d58630cbacfa5c22b3ead"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "7-scenes-redkitchen-evaluation.zip": {
+    "bytes": 140319,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/7-scenes-redkitchen-evaluation.zip",
+    "sha256": "ff3eaa243025a0cdf6dd1ca5364a726acf7c08b36444e49c685e1f014bc4f16e"
+  },
+  "7-scenes-redkitchen.zip": {
+    "bytes": 39950111,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/7-scenes-redkitchen.zip",
+    "sha256": "7cb9a1c9236e6833e910692b1d3f572b970c3fc3493e7641c28f1a45841fa51c"
+  },
+  "sun3d-home_at-home_at_scan1_2013_jan_1-evaluation.zip": {
+    "bytes": 53414,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-home_at-home_at_scan1_2013_jan_1-evaluation.zip",
+    "sha256": "0645890e675444a7b6a49e1e3ac1c443a55a761b65fb275dd5308980a200f757"
+  },
+  "sun3d-home_at-home_at_scan1_2013_jan_1.zip": {
+    "bytes": 43822557,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-home_at-home_at_scan1_2013_jan_1.zip",
+    "sha256": "39de57e992a2be7e125c28fa75bf07b6e54fc045d577a8cee416ff2b58fc0cb0"
+  },
+  "sun3d-home_md-home_md_scan9_2012_sep_30-evaluation.zip": {
+    "bytes": 71399,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-home_md-home_md_scan9_2012_sep_30-evaluation.zip",
+    "sha256": "272b83fcb74cb0faedad4c9f614eb9eedac83bc000de60591422d3daa332cecf"
+  },
+  "sun3d-home_md-home_md_scan9_2012_sep_30.zip": {
+    "bytes": 36250200,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-home_md-home_md_scan9_2012_sep_30.zip",
+    "sha256": "ceb9e1aff1d2eb404200ba1ff83835d6d0178d49b9c31cbbe6ab2de6e2c189e3"
+  },
+  "sun3d-hotel_uc-scan3-evaluation.zip": {
+    "bytes": 62513,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-hotel_uc-scan3-evaluation.zip",
+    "sha256": "cc07c279a355756167dcd850184031f59578b56ed916c732020c47ef7420e957"
+  },
+  "sun3d-hotel_uc-scan3.zip": {
+    "bytes": 54465231,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-hotel_uc-scan3.zip",
+    "sha256": "6fea13f7a0a893e4f190460ec2ebca246736548f8facad6d7d45c781f8ea87da"
+  },
+  "sun3d-hotel_umd-maryland_hotel1-evaluation.zip": {
+    "bytes": 31922,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-hotel_umd-maryland_hotel1-evaluation.zip",
+    "sha256": "1a7822280320c5b6652f30584735ce518af4f3bfd311f2e0a98696d2bbf93c70"
+  },
+  "sun3d-hotel_umd-maryland_hotel1.zip": {
+    "bytes": 51020174,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-hotel_umd-maryland_hotel1.zip",
+    "sha256": "1ef056db5da302f292ce84248f0b777df054d6960061a1715fbb6f9316c684fb"
+  },
+  "sun3d-hotel_umd-maryland_hotel3-evaluation.zip": {
+    "bytes": 18445,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-hotel_umd-maryland_hotel3-evaluation.zip",
+    "sha256": "180bf3749c7353f5e0a0a17220f9760944ed86613aaf787ab1e841e7007912b7"
+  },
+  "sun3d-hotel_umd-maryland_hotel3.zip": {
+    "bytes": 32849425,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-hotel_umd-maryland_hotel3.zip",
+    "sha256": "2dd600fad0cfd98968b9ff1684430f3647f241b3690004154c56d1c058c6f5bc"
+  },
+  "sun3d-mit_76_studyroom-76-1studyroom2-evaluation.zip": {
+    "bytes": 102848,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-mit_76_studyroom-76-1studyroom2-evaluation.zip",
+    "sha256": "f3f49cb14224e777dbb64244a6efae9e43a2d07fc69469e04fd650832535b14e"
+  },
+  "sun3d-mit_76_studyroom-76-1studyroom2.zip": {
+    "bytes": 81715538,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-mit_76_studyroom-76-1studyroom2.zip",
+    "sha256": "dae054676bb08098b661996d03aa23ef6dff0980c7e579e95f0498a81b8370ca"
+  },
+  "sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika-evaluation.zip": {
+    "bytes": 27637,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika-evaluation.zip",
+    "sha256": "4dce89e4d24ba883422cf6b782497889a9ed02f01e5ea0c7f21d19590e128660"
+  },
+  "sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika.zip": {
+    "bytes": 42028135,
+    "url": "https://3dvision.princeton.edu/projects/2016/3DMatch/downloads/scene-fragments/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika.zip",
+    "sha256": "44262d8d601e8b9a739c49bdf5a996d33c7b3976745ff366696dc60ca6f96819"
+  }
+}

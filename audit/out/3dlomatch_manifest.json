@@ -1,0 +1,82 @@
+{
+  "7-scenes-redkitchen/gt.log": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/7-scenes-redkitchen/gt.log",
+    "sha256": "3ae0130ca18542216889c165b1a5d0bc2acde553b9eb4812e8af1ec03c45341a",
+    "bytes": 132876
+  },
+  "7-scenes-redkitchen/gt.info": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/7-scenes-redkitchen/gt.info",
+    "sha256": "d2ea1d0883528beef1dd251adf47e68479a491ca80b5bd54666718e95906df94",
+    "bytes": 329500
+  },
+  "sun3d-home_at-home_at_scan1_2013_jan_1/gt.log": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-home_at-home_at_scan1_2013_jan_1/gt.log",
+    "sha256": "bc84187a0d0b2707fa7b6bf964e3ae83b6e999434e96ceab672175bfc1a1f8f7",
+    "bytes": 73165
+  },
+  "sun3d-home_at-home_at_scan1_2013_jan_1/gt.info": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-home_at-home_at_scan1_2013_jan_1/gt.info",
+    "sha256": "2aa746a8c097f4566dd9ffe5e1cc7dcf805f1b665c6294d54f9752425631e2ce",
+    "bytes": 181380
+  },
+  "sun3d-home_md-home_md_scan9_2012_sep_30/gt.log": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-home_md-home_md_scan9_2012_sep_30/gt.log",
+    "sha256": "57d60595c6a5a1d4b39a613e758c1836a8e8773138705d72992be6160120257c",
+    "bytes": 58239
+  },
+  "sun3d-home_md-home_md_scan9_2012_sep_30/gt.info": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-home_md-home_md_scan9_2012_sep_30/gt.info",
+    "sha256": "5e533f207c862458ab9c29abd955e7a37374555eab8c002206acdc87374690b4",
+    "bytes": 142992
+  },
+  "sun3d-hotel_uc-scan3/gt.log": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-hotel_uc-scan3/gt.log",
+    "sha256": "339660c8dc8dfff21be321bf94adeb7990dc5966c386fc4cf838630532ff9356",
+    "bytes": 55169
+  },
+  "sun3d-hotel_uc-scan3/gt.info": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-hotel_uc-scan3/gt.info",
+    "sha256": "df7fef092b2a2682aac6f4ea31b3cc8c1c21d1d3f944662be259e20cb5d1483e",
+    "bytes": 136987
+  },
+  "sun3d-hotel_umd-maryland_hotel1/gt.log": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel1/gt.log",
+    "sha256": "e87db37ca538630bcadb4e95ea7facfd62953ede7c150d0981d5627fba39f9f6",
+    "bytes": 39928
+  },
+  "sun3d-hotel_umd-maryland_hotel1/gt.info": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel1/gt.info",
+    "sha256": "587c639d7596f8b3a7eaaaa2c5d9d80167d0ce31b547e1eefdd1ca3fd214dba0",
+    "bytes": 99153
+  },
+  "sun3d-hotel_umd-maryland_hotel3/gt.log": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel3/gt.log",
+    "sha256": "6fbd161527307aa3e113bebebb16d61724b32c1229e10cb0d8876913fbf1f2b6",
+    "bytes": 12390
+  },
+  "sun3d-hotel_umd-maryland_hotel3/gt.info": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-hotel_umd-maryland_hotel3/gt.info",
+    "sha256": "de247857572f136ac112c7429cea2850c52f36472e14b289e95aaee72dc501da",
+    "bytes": 30836
+  },
+  "sun3d-mit_76_studyroom-76-1studyroom2/gt.log": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-mit_76_studyroom-76-1studyroom2/gt.log",
+    "sha256": "b1f1e1fc5edee051fbd1eacaf3b694941ea6e1a345ae25dae8c62e50ff325553",
+    "bytes": 60705
+  },
+  "sun3d-mit_76_studyroom-76-1studyroom2/gt.info": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-mit_76_studyroom-76-1studyroom2/gt.info",
+    "sha256": "0def8a1567309eba753055531859b49797a230871a3ddd2bee95964b4eb8aabe",
+    "bytes": 152004
+  },
+  "sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika/gt.log": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika/gt.log",
+    "sha256": "328fa8f91ccc8aadeef8de40f19db75ce4415caa828aafeeb432ab9433b4918d",
+    "bytes": 18165
+  },
+  "sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika/gt.info": {
+    "url": "https://raw.githubusercontent.com/prs-eth/OverlapPredator/8c78f125fc58d62ad7d149adf1fed43ed54937e4/configs/benchmarks/3DLoMatch/sun3d-mit_lab_hj-lab_hj_tea_nov_2_2012_scan1_erika/gt.info",
+    "sha256": "bb61ea086c7bc10d54890f684f6dd3ba9b3e5cb94db7546f43685dcc7e49fb5b",
+    "bytes": 45507
+  }
+}
